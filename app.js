@@ -118,20 +118,27 @@ const deviceSpeak = (list, res) => {
 };
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
-/* ---------------- mascote: Kate, a diva ---------------- */
+/* ---------------- mascote: Kate, a pin-up (poses ilustradas em kate/*.webp) ---------------- */
 const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob', 'finger', 'tongue', 'bite', 'kiss', 'facepalm', 'shimmy', 'point', 'lick', 'grimace', 'naughty', 'wink'];
 const EMO = { finger: '🖕', tongue: '😛', bite: '🫦', kiss: '😘', facepalm: '🤦‍♀️', shimmy: '💃', dance: '💃', angry: '😡', flirt: '😏', cafune: '🥰', annoyed: '😤', cool: '😎', roll: '🙄', point: '👉', lick: '👅', grimace: '🤪', naughty: '😏', wink: '😉' };
 // gestos por situação; o dedo do meio some no modo boca limpa
 const GEST = { wrong: ['finger', 'point', 'tongue', 'grimace', 'facepalm', 'point'], right: ['bite', 'lick', 'kiss', 'naughty', 'wink', 'shimmy'], combo: ['shimmy', 'kiss', 'lick', 'naughty'], noheart: ['finger', 'facepalm', 'point'], poke: ['tongue', 'grimace', 'naughty', 'wink', 'bite', 'lick'], swipe: ['lick', 'naughty', 'bite', 'kiss', 'wink'], drag: ['finger', 'point', 'annoyed'], quit: ['tongue', 'finger', 'kiss', 'grimace'], cafune: ['bite', 'naughty', 'lick'], idle: ['wink', 'lick', 'naughty'] };
+const POSE = { wink: 'wink', flirt: 'wink', kiss: 'wink', cool: 'wink', naughty: 'bite', bite: 'bite', cafune: 'bite', lick: 'lick', tongue: 'tongue', grimace: 'tongue', point: 'point', angry: 'point', annoyed: 'point', finger: 'point', facepalm: 'point' };
+const STICK = { finger: '🖕', facepalm: '🤦‍♀️', grimace: '🤪', kiss: '😘', shimmy: '💃', dance: '💃', angry: '💢', naughty: '😏', happy: '✨', roll: '🙄', cafune: '🥰' };
+Object.values(POSE).concat('base').forEach(p => { const i = new Image(); i.src = 'kate/' + p + '.webp'; });
 const gest = k => { let a = GEST[k] || []; if (st.mouth === 'clean') a = a.filter(x => x !== 'finger'); return a.length ? rnd(a) : null; };
 const M = $('mascot');
 const gpop = document.createElement('span'); gpop.className = 'gpop'; M.appendChild(gpop);
+const cimg = document.createElement('img'); cimg.className = 'cimg'; cimg.alt = ''; cimg.draggable = false; M.appendChild(cimg);
 let faceT;
 const face = (m, ms = 1800) => {
   M.classList.remove(...STATES); gpop.classList.remove('on');
   void M.offsetWidth; if (m) M.classList.add(m);
-  if (m && M.classList.contains('custom') && EMO[m]) { gpop.textContent = EMO[m]; gpop.classList.add('on'); }
-  clearTimeout(faceT); faceT = setTimeout(() => M.classList.remove(...STATES), ms);
+  const own = !!localStorage.getItem('kate-img');
+  if (!own) cimg.src = 'kate/' + (POSE[m] || 'base') + '.webp';
+  const e = own ? EMO[m] : STICK[m];
+  if (m && e) { gpop.textContent = e; gpop.classList.add('on'); }
+  clearTimeout(faceT); faceT = setTimeout(() => { M.classList.remove(...STATES); if (!localStorage.getItem('kate-img')) cimg.src = 'kate/base.webp'; }, ms);
 };
 // mood: shout (grito), happy, irony, flirt, normal
 const kate = (text, mood, g) => {
@@ -143,8 +150,7 @@ const kate = (text, mood, g) => {
 const react = (cat, mood, faceName) => { const t = line(cat); kate(t, mood, faceName || gest(cat)); speak([{ t, lang: 'pt', mood }]); };
 
 // imagem própria como mascote (fica só no aparelho, em localStorage)
-const cimg = document.createElement('img'); cimg.className = 'cimg'; cimg.alt = ''; M.appendChild(cimg);
-const applyMascotImg = () => { const d = localStorage.getItem('kate-img'); if (d) cimg.src = d; M.classList.toggle('custom', !!d); };
+const applyMascotImg = () => { const d = localStorage.getItem('kate-img'); cimg.src = d || 'kate/base.webp'; M.classList.add('custom'); };
 applyMascotImg();
 $('mimg').onchange = e => {
   const f = e.target.files[0]; if (!f) return;

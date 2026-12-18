@@ -220,3 +220,13 @@ html{scroll-padding-bottom:96px}
 .mascot.bite .arch-r{transform:translateY(-3px) rotate(-8deg)}
 @keyframes pnt{to{transform:translateX(3px) rotate(-3deg)}}
 @keyframes lk{from{transform:translateX(0)}to{transform:translateX(12px)}}
+
+/* poses ilustradas: troca suave + movimento por estado */
+.mascot.custom .cimg{transition:transform .25s}
+.mascot.custom.happy .cimg,.mascot.custom.wink .cimg,.mascot.custom.kiss .cimg{animation:hop .45s 2}
+.mascot.custom.point .cimg,.mascot.custom.finger .cimg{animation:jab .22s 6 alternate}
+.mascot.custom.lick .cimg,.mascot.custom.bite .cimg,.mascot.custom.naughty .cimg{transform:rotate(4deg) scale(1.04);filter:drop-shadow(0 0 12px #ff7aa2)}
+.mascot.custom.tongue .cimg,.mascot.custom.grimace .cimg{animation:nuzzle .25s 6 alternate}
+.mascot.custom.shimmy .cimg{animation:shim .12s 14 alternate}
+.mascot.custom.facepalm .cimg{transform:rotate(-8deg) translateY(4px)}
+@keyframes jab{to{transform:translateY(-3px) scale(1.05)}}
