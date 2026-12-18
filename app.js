@@ -380,12 +380,27 @@ const renderSnd = () => {
   ];
   $('sndinfo').innerHTML = info.map(([k, v]) => `<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join('') + SND.log.map(l => `<li class="muted">${esc(l)}</li>`).join('');
 };
-$('beep').onclick = () => {
+// Bip por dois caminhos: Web Audio e um arquivo WAV gerado na hora (<audio>).
+const wavBeep = () => {
+  const sr = 8000, n = sr * 0.6, b = new ArrayBuffer(44 + n * 2), d = new DataView(b);
+  const w = (o, t) => [...t].forEach((c, i) => d.setUint8(o + i, c.charCodeAt(0)));
+  w(0, 'RIFF'); d.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true);
+  d.setUint32(24, sr, true); d.setUint32(28, sr * 2, true); d.setUint16(32, 2, true); d.setUint16(34, 16, true); w(36, 'data'); d.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) d.setInt16(44 + i * 2, Math.sin(2 * Math.PI * 660 * i / sr) * 12000, true);
+  return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+};
+$('beep').onclick = async () => {
   try {
-    const A = new (window.AudioContext || window.webkitAudioContext)(), o = A.createOscillator(), g = A.createGain();
-    o.frequency.value = 660; g.gain.value = .3; o.connect(g); g.connect(A.destination); o.start(); o.stop(A.currentTime + .6);
-    slog('Bip tocado. Se não ouviu, é volume de mídia do celular.');
-  } catch (e) { slog('Bip falhou: ' + e.message); }
+    const A = new (window.AudioContext || window.webkitAudioContext)();
+    if (A.state !== 'running') await A.resume();
+    const o = A.createOscillator(), g = A.createGain();
+    o.frequency.value = 660; g.gain.value = .4; o.connect(g); g.connect(A.destination); o.start(); o.stop(A.currentTime + .5);
+    slog('Bip 1 (Web Audio): estado ' + A.state);
+  } catch (e) { slog('Bip 1 falhou: ' + e.message); }
+  setTimeout(() => {
+    const a = new Audio(wavBeep()); a.volume = 1;
+    a.play().then(() => slog('Bip 2 (arquivo de áudio) tocando.')).catch(e => slog('Bip 2 bloqueado: ' + e.name));
+  }, 800);
 };
 $('plain').onclick = () => {
   if (!WS) return slog('Sem voz neste navegador.');
