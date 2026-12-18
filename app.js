@@ -406,8 +406,9 @@ $('reset').onclick = () => {
   $('reset').dataset.sure = 1; $('reset').textContent = 'Toque de novo para confirmar';
 };
 let installEvt = null;
-addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('install').hidden = false; });
-$('install').onclick = async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice; installEvt = null; $('install').hidden = true; };
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('install').hidden = false; $('instbar').hidden = false; });
+addEventListener('appinstalled', () => { $('instbar').hidden = true; $('install').hidden = true; });
+$('install').onclick = $('instbtn').onclick = async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice; installEvt = null; $('install').hidden = true; $('instbar').hidden = true; };
 
 /* ---------------- teste de som ---------------- */
 const renderSnd = () => {
