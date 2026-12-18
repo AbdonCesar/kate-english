@@ -1,8 +1,8 @@
 [
  {
   "lang": "pt",
-  "text": "Lição: Cumprimentos. Valendo.",
-  "mood": "normal"
+  "text": "Lição um: cumprimentos. O básico do básico. Até papagaio sabe. E eu sou arara, então imagina.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -10,9 +10,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "How are you é pergunta de educação, não de terapia. Responde curto.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'm fine, thank you.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "I'm é I am encurtado. Nativo sempre encurta. Fala aim, não i ãm.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -20,14 +30,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Nada de my name's is. É my name is, e pronto.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Nice to meet you.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Só na primeira vez que conhece alguém. Na segunda, é nice to see you.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Good morning.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Vale até o meio-dia. Depois é good afternoon. E good night é tchau, não oi.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -36,8 +61,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Sobre mim. Valendo.",
-  "mood": "normal"
+  "text": "See you é o tchau casual. Tomorrow fala tu-má-rou.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Agora você vai falar de você. Seu assunto favorito, imagino.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -45,9 +75,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Brazil com Z em inglês. E from é de onde você veio.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I am forty-three years old.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Em inglês você é a idade, não tem. Nada de I have forty-three years.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -55,14 +95,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Work in pra área, work at pra empresa. Work at Onfly, work in technology.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I like coffee.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Like não leva of. I like coffee. Simples, como você.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I speak a little English.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "A little é um pouco. Sem o a, vira quase nada. E aí é verdade demais.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -71,8 +126,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Números e horas. Valendo.",
-  "mood": "normal"
+  "text": "Don't é do not. Melhor que fazer cara de paisagem.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Números e horas. Pra você parar de chegar atrasado nas reuniões.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -80,9 +140,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Pergunta clássica. Não é what hours are, pelo amor de Deus.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "It's three o'clock.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "O'clock só em hora cheia. Três e meia é three thirty.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -90,14 +160,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "At pra horário. At ten, at noon, at midnight.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I need five minutes.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Minutes fala mí-nits. Esquece o u.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "How much is it?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "How much pra preço e coisa que não se conta. How many pra coisa contável.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -106,8 +191,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Sobrevivência. Valendo.",
-  "mood": "normal"
+  "text": "Dia da semana em inglês tem letra maiúscula. Monday. Respeita.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Frases de sobrevivência. Pra quando você travar. E você vai travar.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -115,9 +205,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Salva-vidas. Usa sem vergonha. Vergonha é fingir que entendeu.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Speak slowly, please.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Slowly com ly porque descreve como falar.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -125,14 +225,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Nos Estados Unidos é bathroom ou restroom. Toilet soa meio grosseiro lá.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'm sorry, I'm late.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Late é atrasado. Later é mais tarde. Não troca, que pega mal.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Thank you very much.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Th com a língua entre os dentes. Tank é tanque de guerra.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -141,8 +256,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Rotina. Valendo.",
-  "mood": "normal"
+  "text": "Pra pedir licença ou chamar atenção. Sorry é depois que já fez besteira.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Rotina. Presente simples. O tempo verbal que você vai usar o dia inteiro.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -150,9 +270,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Wake up é acordar. Get up é sair da cama. Você faz as duas, espero.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I usually work from home.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Usually vem antes do verbo. Fala iú-ju-a-li, engole o meio.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -160,14 +290,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "A lot of serve pra tudo. Coringa preguiçoso. Adoro.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I go to the gym on Mondays.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "On pra dias da semana. Mondays no plural é toda segunda. Mentiroso.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'm tired today.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Tired é cansado. Tiring é cansativo. Você é tired, a reunião é tiring.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -176,8 +321,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Passado. Valendo.",
-  "mood": "normal"
+  "text": "Pergunta a profissão, não o que você está fazendo agora. Pegadinha clássica.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Passado. Onde a maioria dos brasileiros morre. Bora morrer com estilo.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -185,9 +335,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Verbo regular ganha ed. E last week sem the. Nunca the last week.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Yesterday I worked a lot.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Worked soa uôrkt. O ed vira um t mudinho.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -195,14 +355,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Pergunta no passado usa did, e o verbo volta ao normal. Did you got não existe.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I didn't see the message.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Didn't mais verbo normal. I didn't saw é erro de iniciante.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "We had a good meeting.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Had é o passado de have. Irregular. Não tem lógica, é inglês.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -211,8 +386,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Viagem. Valendo.",
-  "mood": "normal"
+  "text": "Go vira went só na afirmação. Na pergunta, o did já fez o serviço.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Viagem. Pra você não passar vexame no aeroporto. De novo.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -220,9 +400,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Reservation pra hotel e restaurante. Booking também serve.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'd like a window seat.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "I'd like é o eu quero educado. I want soa criança mimada.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -230,14 +420,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Breakfast é quebrar o jejum. Viu? Às vezes tem lógica.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "My flight was cancelled.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Flight é voo. Fight é briga. Troca e vai ter briga no balcão.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "How do I get downtown?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Downtown é o centro da cidade. Get to é chegar em algum lugar.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -246,8 +451,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Restaurante e compras. Valendo.",
-  "mood": "normal"
+  "text": "Check nos Estados Unidos, bill na Inglaterra. Nunca the account.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Restaurante e compras. A parte que você mais gosta: gastar dinheiro.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -255,9 +465,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Ninguém fala give me. É I'd like ou can I get.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Do you have a table for two?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Table for two. Ou for one, se for o seu caso. Sem julgamento. Muito.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -265,14 +485,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "By card, in cash. Dinheiro vivo é in cash, não with money.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "This is too expensive.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Too é demais, com tom de reclamação. Very é só muito.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "What do you recommend?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Recommend com um c e dois m. E nada de recommend me.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -281,8 +516,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Reuniões. Valendo.",
-  "mood": "normal"
+  "text": "Te salva do vendedor chato em qualquer loja do mundo.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Reuniões. Agora é trabalho de verdade. Para de tremer.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -290,9 +530,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Let's é let us. Abre a reunião com autoridade. Ou finge que tem.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Could you share your screen?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Could é mais educado que can. Com cliente, sempre could.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -300,14 +550,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Walk through é explicar passo a passo. Frase de consultor caro.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Does that make sense?",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Does já leva o s. Então é make, não makes.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'll follow up by email.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Follow up é dar retorno. Gringo fala isso cinco vezes por dia.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -316,8 +581,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Implantação com cliente. Valendo.",
-  "mood": "normal"
+  "text": "Schedule: americano fala ské-djul. Escolhe um sotaque e banca.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Implantação com cliente. Seu ganha-pão. Errar aqui é vergonha profissional.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -325,9 +595,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Rollout é implantar em fases. Take pra duração: it takes three weeks.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "We need to set up the travel policy.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Set up separado é verbo, configurar. Setup junto é o substantivo.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -335,14 +615,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Responsible for, com for. Nunca responsible of. O português te trai aqui.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "We'll train your team on Friday.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Train é treinar, training é o treinamento. E on Friday, com on.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Is this deadline realistic?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Deadline é prazo final. Pergunta perfeita pra cliente otimista demais.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -351,8 +646,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Resolvendo problemas. Valendo.",
-  "mood": "normal"
+  "text": "Go live é entrar em produção. Datas usam on: on the first.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Resolvendo problemas. Cliente bravo, você calmo. Pelo menos na voz.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -360,9 +660,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Concern é preocupação. Frase mágica pra baixar a temperatura.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "We're looking into it right now.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Look into é investigar. Right now passa urgência. Mesmo que seja mentira.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -370,14 +680,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Elegante, curto, profissional. Tudo que você ainda não é.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "It won't happen again.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Won't é will not. Promete só se for cumprir, né, safado.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Could you send me a screenshot?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Screenshot é print. Se falar print, o gringo vai imprimir.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -386,8 +711,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Dando opinião. Valendo.",
-  "mood": "normal"
+  "text": "Melhor que sorry for the delay. Agradece em vez de se humilhar.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Dando opinião. Finalmente você vai poder discordar em inglês.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -395,9 +725,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "In my opinion, com in. Nunca on my opinion.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'm not sure about that.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Jeito educado de dizer: isso é besteira.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -405,14 +745,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Agree já é verbo. I am agree é a cara do brasileiro. Não seja.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "That's a fair point.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Reconhece o argumento sem se render. Frase de negociador.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "What do you think?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Think com a língua entre os dentes. Não é tink.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -421,8 +776,143 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Negociação. Valendo.",
+  "text": "Depends on, com on. Nunca depends of. O português sabotando de novo.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Ligações e videochamadas. Onde o sinal cai e o seu inglês também.",
+  "mood": "irony"
+ },
+ {
+  "lang": "en",
+  "text": "Can you hear me?",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Primeira frase de toda call. A segunda é: you are on mute.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "You're on mute.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "A frase mais dita do século. Mute fala miút.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Sorry, you broke up.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Broke up aqui é a ligação cortar. Não é término de namoro. Contexto, amor.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Let me call you back.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Call back é retornar a ligação. Sem o back, é só ligar.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "I'll send you the invite.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Invite é o convite da reunião. Invitation é mais formal.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Let's wrap up.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Wrap up é encerrar. A frase favorita de quem tem outra call em seguida.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Small talk. Conversa fiada em inglês. Sim, até pra enrolar tem técnica.",
+  "mood": "irony"
+ },
+ {
+  "lang": "en",
+  "text": "How was your weekend?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Pergunta de segunda-feira. Responde mais que good, por favor.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "It was pretty relaxing.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Pretty aqui é bastante, não bonito. Pretty good, pretty tired.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Any plans for the holidays?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Holidays é feriado ou férias. Vacation é o americano pra férias.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "I've been really busy lately.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Present perfect: começou antes e continua. Lately é ultimamente.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "The weather is crazy today.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Clima é o assunto universal de quem não tem assunto.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "We should grab lunch sometime.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Grab lunch é almoçar junto. Sometime quase sempre quer dizer nunca.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Negociação. Aqui o inglês vira dinheiro. Ou prejuízo.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -430,9 +920,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Willing to é estar disposto. Soa generoso sem parecer desesperado.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "That's the best we can do.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Frase de fechamento. Fala firme. Se tremer a voz, perdeu.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -440,14 +940,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Meet halfway é cada um ceder um pouco. Você cede menos, claro.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Can we revisit the terms?",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Revisit é rever. Mais elegante que can we change.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'll need to run it by my manager.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Run it by é pedir aprovação. A desculpa universal pra ganhar tempo.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -456,8 +971,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Phrasal verbs. Valendo.",
-  "mood": "normal"
+  "text": "Aperta a mão e sorri. Mesmo que tenha perdido.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Phrasal verbs. O terror dos brasileiros. Verbo mais preposição muda tudo.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -465,9 +985,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Go over é revisar. Não é passar por cima. Mas às vezes é.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "We need to figure it out.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Figure out é descobrir, entender. O out vai no fim.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -475,14 +1005,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Give up é desistir. Você não vai, né? Eu não deixo.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'll look into it.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Look into investiga, look at olha, look for procura. Bem-vindo ao inferno.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "They called off the meeting.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Call off é cancelar. Cancel também serve, mas call off soa nativo.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -491,8 +1036,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Expressões nativas. Valendo.",
-  "mood": "normal"
+  "text": "Fill in é colocar alguém a par. Pra quando você chega atrasado. De novo.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Expressões nativas. Pra parar de falar inglês de livro didático.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -500,9 +1050,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Não é ciência de foguete. O nosso bicho de sete cabeças.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Let's touch base tomorrow.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Touch base é se falar rapidinho. Jargão corporativo puro.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -510,14 +1070,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Estar na mesma página é estar alinhado. Gestor adora.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "It's a win-win situation.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Fala isso e o cliente acha que fez bom negócio.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "I'm swamped this week.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Swamped é atolado de trabalho. Desculpa perfeita pra fugir de reunião.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -526,8 +1101,13 @@
  },
  {
   "lang": "pt",
-  "text": "Lição: Apresentações. Valendo.",
-  "mood": "normal"
+  "text": "Vamos ser breves. Coisa que você não sabe fazer.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Apresentações. Você no palco, todo mundo olhando. Respira.",
+  "mood": "irony"
  },
  {
   "lang": "en",
@@ -535,9 +1115,19 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Going to pra plano. Abre dizendo o que vem.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "As you can see on this slide.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "On this slide, com on. Aponta e fala com confiança.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -545,14 +1135,29 @@
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "Grew é o passado de grow. By diz quanto cresceu.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "Let me give you an example.",
   "mood": "normal"
  },
  {
+  "lang": "pt",
+  "text": "A ponte entre a teoria e o mundo real. Use muito.",
+  "mood": "tip"
+ },
+ {
   "lang": "en",
   "text": "To sum up, we're on track.",
   "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "To sum up é resumindo. On track é no caminho certo.",
+  "mood": "tip"
  },
  {
   "lang": "en",
@@ -561,192 +1166,437 @@
  },
  {
   "lang": "pt",
-  "text": "PUTA MERDA! ISSO NÃO É INGLÊS, É CENA DE CRIME!",
+  "text": "Any em pergunta. E reza pra ninguém perguntar nada difícil.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Feedback e conversas difíceis. Ser sincero sem ser demitido.",
+  "mood": "irony"
+ },
+ {
+  "lang": "en",
+  "text": "I'd like to share some feedback.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Abre a conversa sem assustar. Share soa colaborativo.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "I see where you're coming from.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Mostra empatia antes de discordar. Truque de gente esperta.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "I have to push back on that.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Push back é discordar, resistir. Educado, mas firme.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Let's not point fingers.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Ótima frase quando a culpa é sua.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "That's not quite what I meant.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Quite suaviza. Sem ele, soa como briga.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "I appreciate your honesty.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Agradece mesmo quando dói. Principalmente quando dói.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "Condicionais. If, would, could. Pra falar do que podia ter sido, e não foi.",
+  "mood": "irony"
+ },
+ {
+  "lang": "en",
+  "text": "If I were you, I would accept it.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "If I were, não if I was. Gramática chique. Decora.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "If we had more time, we could do it.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Had aqui é hipótese, não passado. É imaginação.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "I wish I had known earlier.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Arrependimento: I wish I had known. Usa quando o cliente esconde informação.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Had I known, I would have called.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Inversão: had I known. Soa muito culto. Usa pra se exibir.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "What would you do in my position?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Would pra hipótese. Ótima pra pedir conselho e jogar a bomba pro outro.",
+  "mood": "tip"
+ },
+ {
+  "lang": "en",
+  "text": "Unless we act now, we'll lose the client.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Unless é a menos que. O not já vem embutido.",
+  "mood": "tip"
+ },
+ {
+  "lang": "pt",
+  "text": "PUTA MERDA! EU SOU UMA ARARA E FALO INGLÊS MELHOR QUE VOCÊ!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "CARALHO! O PAPAGAIO DA MINHA AVÓ FALA MELHOR QUE ISSO!",
+  "text": "CARALHO! EU TE EXPLIQUEI ISSO AGORINHA!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "PORRA! O SHAKESPEARE SE REVIROU NO TÚMULO!",
+  "text": "PORRA, SÉRIO? VOU PEDIR DEMISSÃO DE SER SUA PROFESSORA!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "QUE MERDA FOI ESSA? GOOGLE TRADUTOR DE RESSACA?",
+  "text": "QUE MERDA FOI ESSA? GOOGLE TRADUTOR BÊBADO NO CARNAVAL?",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "PUTA QUE PARIU! ATÉ O ESTAGIÁRIO PERCEBEU ESSA!",
+  "text": "PUTA QUE PARIU! ATÉ O MEU POLEIRO ACERTARIA ESSA!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "CACETE! ESSA FRASE PRECISA DE UTI!",
+  "text": "CACETE! EU MEREÇO UM AUMENTO!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "JESUS AMADO! ESSA FRASE PRECISA DE AMBULÂNCIA!",
+  "text": "AI, QUE VERGONHA ALHEIA! TÔ ATÉ VERMELHA. AH, NÃO. EU JÁ SOU VERMELHA.",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "NÃO, NÃO, NÃO! PARABÉNS, VOCÊ INVENTOU UM IDIOMA NOVO!",
+  "text": "ERROU! E ERROU COM CONFIANÇA. EU GOSTO DE GENTE DECIDIDA, MAS NÃO ASSIM!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "ERRADO! MEU GATO ERRA MENOS, E ELE É UM GATO!",
+  "text": "NÃO, NÃO, NÃO! VOCÊ INVENTOU UM IDIOMA NOVO E NINGUÉM FOI CONVIDADO!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "AI MEUS OUVIDOS! ISSO É INGLÊS DO JOEL SANTANA!",
+  "text": "ERROU FEIO! MAS RELAXA. BELEZA NÃO É TUDO. INTELIGÊNCIA, PELO VISTO, TAMBÉM NÃO.",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "ERROU! E COM CONFIANÇA, AINDA POR CIMA!",
+  "text": "SOCORRO! CHAMA O SHAKESPEARE QUE ELE TÁ PASSANDO MAL!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "Olha só, gramática de verdade. Quem é você e o que fez com meu aluno?",
+  "text": "ERRADO, MEU BEM! TÁ ME TESTANDO OU É TALENTO NATURAL?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Óbvio. Eu sou uma ótima professora.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Certo. Não deixa subir à cabeça.",
+  "text": "Hmm, olha só. Tô até ficando interessada.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Ora, ora. Alguém estudou. Ou deu sorte.",
+  "text": "Certo. Mas não se acha, que quem se acha aqui sou eu.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Nada mal. Só fiquei levemente decepcionada.",
+  "text": "Acertou. Deve ter sido sorte, mas eu levo o crédito.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Perfeito. Marca a data, isso não vai se repetir tanto.",
+  "text": "Ai, que pronúncia gostosa. Continua assim que eu gosto.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Tá bom. Foi bom. Odeio admitir.",
+  "text": "Perfeito. Viu o que acontece quando você presta atenção em mim?",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Ah, então você sabe inglês. Interessante.",
+  "text": "Muito bem. Quase tão bom quanto eu. Quase.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Liso. Quase nativo. Quase.",
+  "text": "Acertou! Vou postar no meu Instagram: meu aluno não é uma tragédia.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Porra, essa foi boa. Quem soprou pra você?",
+  "text": "Isso! Tô orgulhosa. E eu não me orgulho de ninguém.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Acertou. Vou fingir que não fiquei impressionada.",
+  "text": "Porra, mandou bem. Quem te ensinou? Ah, é. Eu.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Três seguidas? Tá bom, exibido.",
+  "text": "Certo. Agora fala de novo, devagarinho, só pra mim.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Não fica convencido. O mérito é todo meu.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Três seguidas! Tá querendo me impressionar? Tá conseguindo.",
   "mood": "happy"
  },
  {
   "lang": "pt",
-  "text": "Combo! Virou palestrante do TED agora?",
+  "text": "Combo! Desse jeito eu vou ter que te chamar pra jantar.",
   "mood": "happy"
  },
  {
   "lang": "pt",
-  "text": "Pegando fogo. Não vai cagar tudo agora.",
+  "text": "Pegando fogo! Não vai fazer merda agora, hein.",
   "mood": "happy"
  },
  {
   "lang": "pt",
-  "text": "ACABARAM AS VIDAS, PORRA! VAI BEBER ÁGUA E VOLTA!",
+  "text": "Sequência perfeita. Você anda estudando escondido de mim, safado?",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "ACABARAM AS VIDAS, PORRA! VAI TOMAR UM CAFÉ E VOLTA COM CÉREBRO!",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "FIM DE JOGO! FOI UM BELO DESASTRE!",
+  "text": "GAME OVER! FOI LINDO. LINDO DE TRÁGICO.",
   "mood": "shout"
  },
  {
   "lang": "pt",
-  "text": "Lição feita. Tô quase orgulhosa. Não conta pra ninguém.",
+  "text": "SEM VIDAS! EU AVISEI. EU SEMPRE AVISO. NINGUÉM ME ESCUTA.",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição feita. Pode me agradecer. Em inglês, de preferência.",
   "mood": "happy"
  },
  {
   "lang": "pt",
-  "text": "Sobreviveu. Amanhã tem mais, não foge.",
+  "text": "Acabou. Você sobreviveu. Eu sou mesmo incrível.",
   "mood": "happy"
  },
  {
   "lang": "pt",
-  "text": "Puta merda, você terminou mesmo.",
+  "text": "Puta merda, você terminou. Vou contar pras outras araras.",
   "mood": "happy"
  },
  {
   "lang": "pt",
-  "text": "Ei! Tira o dedo de mim e vai estudar.",
+  "text": "Fim da lição. Amanhã eu te quero aqui de novo. Não me faz esperar.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Pronto, ensinei. Agora vamos ver se entrou alguma coisa nessa cabeça.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Tá me cutucando por quê? Fala inglês!",
+  "text": "A aula acabou. Agora é prova. Sem cola, safado.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Eu sou uma gambá, não um botão. Mas pode continuar.",
+  "text": "Chega de moleza. Hora de mostrar serviço.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Mais um toque e eu solto o cheiro, hein.",
+  "text": "Ei! Tira a mão, que eu cobro por hora.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Porra, que carência. Vai fazer a lição.",
+  "text": "Tá me cutucando por quê? Carência se trata no psicólogo.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Sim, sou linda. Agora estuda.",
+  "text": "Hmm, ousado. Mas primeiro termina a lição.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Voltou? Achei que tinha desistido.",
+  "text": "Eu sou uma arara de luxo, não um botão de elevador.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Bora. Hoje eu tô sem paciência.",
+  "text": "Cutuca de novo e eu te bloqueio.",
   "mood": "irony"
  },
  {
   "lang": "pt",
-  "text": "Escolhe uma lição. E não me envergonha.",
+  "text": "Sim, eu sou linda. Pode admirar. De longe.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Porra, que mão boba! Vai estudar.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Gostou das minhas penas? Custaram caro.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Ai, cafuné. Continua. Mas não conta pra ninguém.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Hmm, assim você me desconcentra.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Tá bom, tá bom, pode parar. Ou não.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Me solta! Eu não sou bicho de pelúcia!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Ei! Respeita a diva!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Olha o rebolado! Sou fluente até no samba.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Dança da vitória! Mesmo sem vitória nenhuma.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Oi? Dormiu? Eu tô aqui perdendo meu tempo precioso.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Vai ficar aí me olhando? Eu sei que sou bonita, mas estuda.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Ah, voltou. Sabia que não ia resistir a mim.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Chegou a professora mais linda do app. A única, mas ainda assim.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Bora estudar? Eu tô de bom humor. Aproveita, que dura pouco.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Fugindo? Clássico. Volta quando crescer.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Já vai? Tava começando a gostar de você.",
   "mood": "irony"
  },
  {

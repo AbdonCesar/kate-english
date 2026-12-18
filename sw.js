@@ -1,7 +1,7 @@
 // Cache do app: tudo funciona offline, inclusive os áudios da Kate.
 // Só a Conversa livre (IA) e frases sem gravação precisam de internet.
 importScripts('audio.js');
-const C = 'kate-v7';
+const C = 'kate-v8';
 const FILES = ['./', 'index.html', 'app.js', 'data.js', 'audio.js', 'style.css', 'manifest.json', 'icon-192.png', 'icon-512.png', ...Object.values(self.AUDIO)];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x))))); self.clients.claim(); });

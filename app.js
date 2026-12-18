@@ -65,7 +65,7 @@ const onlineSpeak = (list, id, done, fallback) => {
   const next = () => {
     if (id !== onlineId) return;
     if (i >= q.length) { $('mascot').classList.remove('talk'); return done(); }
-    const { c, f, p } = q[i++], m = f ? OMOOD.normal : OMOOD[p.mood || 'normal']; // emoção já vem gravada no arquivo offline
+    const { c, f, p } = q[i++], m = f ? OMOOD.normal : (OMOOD[p.mood] || OMOOD.normal); // emoção já vem gravada no arquivo offline
     player.src = f || ttsUrl(c, p.lang);
     const rate = m.r * (p.lang === 'en' ? +st.rate / 0.95 : 1) * (p.slow ? 0.75 : 1);
     player.preservesPitch = player.mozPreservesPitch = player.webkitPreservesPitch = m.keep || !!p.slow;
@@ -103,7 +103,7 @@ const deviceSpeak = (list, res) => {
       const u = new SpeechSynthesisUtterance(p.mood === 'shout' ? p.t.toLowerCase() : p.t);
       u.lang = p.lang === 'en' ? 'en-US' : 'pt-BR';
       const v = pickVoice(p.lang); if (v) u.voice = v;
-      const m = MOOD[p.mood || 'normal'];
+      const m = MOOD[p.mood] || MOOD.normal;
       u.pitch = m.pitch; u.rate = (p.lang === 'en' ? +st.rate : 1) * m.rate * (p.slow ? 0.75 : 1); u.volume = 1;
       u.onstart = () => { SND.started = true; if (i === 0) slog('Falando: ' + u.lang); if (id === speakId) $('mascot').classList.add('talk'); };
       u.onerror = e => { slog('Erro da voz: ' + (e.error || '?') + ' (' + u.lang + ')'); if (i === list.length - 1) { $('mascot').classList.remove('talk'); res(); } };
@@ -118,18 +118,66 @@ const deviceSpeak = (list, res) => {
 };
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
-/* ---------------- mascote ---------------- */
+/* ---------------- mascote: Kate, a arara ---------------- */
+const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob'];
+const M = $('mascot');
 let faceT;
 const face = (m, ms = 1800) => {
-  const el = $('mascot'); el.classList.remove('angry', 'happy', 'roll');
-  void el.offsetWidth; if (m) el.classList.add(m);
-  clearTimeout(faceT); faceT = setTimeout(() => el.classList.remove('angry', 'happy', 'roll'), ms);
+  M.classList.remove(...STATES);
+  void M.offsetWidth; if (m) M.classList.add(m);
+  clearTimeout(faceT); faceT = setTimeout(() => M.classList.remove(...STATES), ms);
 };
+// mood: shout (grito), happy, irony, flirt, normal
 const kate = (text, mood) => {
-  const r = $('react'); r.textContent = text; r.classList.toggle('shout', mood === 'shout');
-  face(mood === 'shout' ? 'angry' : mood === 'happy' ? 'happy' : mood === 'irony' ? 'roll' : null, mood === 'shout' ? 2600 : 1800);
+  const r = $('react'); r.textContent = text;
+  r.classList.toggle('shout', mood === 'shout'); r.classList.toggle('flirt', mood === 'flirt');
+  const f = mood === 'shout' ? 'angry' : mood === 'happy' ? rnd(['happy', 'cool', 'flirt']) : mood === 'irony' ? rnd(['roll', 'cool']) : mood === 'flirt' ? 'flirt' : null;
+  face(f, mood === 'shout' ? 2600 : 2200);
 };
-$('mascot').onclick = () => { const t = line('poke'); kate(t, rnd(['happy', 'irony'])); speak([{ t, lang: 'pt', mood: 'irony' }]); };
+const react = (cat, mood, faceName) => { const t = line(cat); kate(t, mood); if (faceName) face(faceName, 2600); speak([{ t, lang: 'pt', mood }]); };
+
+// olhos seguem o dedo/mouse pela tela inteira
+const pupils = M.querySelector('.pupils');
+const look = (x, y) => {
+  const r = M.getBoundingClientRect(); if (!r.width) return;
+  const cx = r.left + r.width / 2, cy = r.top + r.height * 0.33, dx = x - cx, dy = y - cy, d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 200);
+  pupils.style.transform = `translate(${(dx / d * 2.6 * k).toFixed(2)}px,${(dy / d * 2.6 * k).toFixed(2)}px)`;
+};
+addEventListener('pointermove', e => look(e.clientX, e.clientY), { passive: true });
+addEventListener('pointerdown', e => { look(e.clientX, e.clientY); lastAct = Date.now(); }, { passive: true });
+
+// piscar sozinha de vez em quando
+const blink = () => { if (!M.classList.contains('cafune')) { M.classList.add('blink'); setTimeout(() => M.classList.remove('blink'), 140); } setTimeout(blink, 2200 + Math.random() * 3500); };
+setTimeout(blink, 2000);
+
+// toque = provocação, toque duplo = dança, segurar = cafuné, arrastar = irritada
+let down = null, lastTap = 0, tapT, longT, dragged = false, lastAct = Date.now();
+M.addEventListener('pointerdown', e => {
+  down = { x: e.clientX, y: e.clientY, t: Date.now() }; dragged = false;
+  try { M.setPointerCapture(e.pointerId); } catch (x) {}
+  longT = setTimeout(() => { if (down && !dragged) { down.long = true; react('cafune', 'flirt'); M.classList.add('cafune'); } }, 550);
+});
+M.addEventListener('pointermove', e => {
+  if (!down || dragged || down.long) return;
+  if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 28) { dragged = true; clearTimeout(longT); react('drag', 'shout', 'annoyed'); if (navigator.vibrate) navigator.vibrate(60); }
+});
+const up = () => {
+  clearTimeout(longT); if (!down) return;
+  const wasLong = down.long; down = null; M.classList.remove('cafune');
+  if (wasLong || dragged) return;
+  const now = Date.now();
+  if (now - lastTap < 320) { clearTimeout(tapT); lastTap = 0; react('dance', 'happy', 'dance'); return; }
+  lastTap = now;
+  tapT = setTimeout(() => react('poke', rnd(['irony', 'flirt'])), 330);
+};
+M.addEventListener('pointerup', up); M.addEventListener('pointercancel', up);
+M.addEventListener('contextmenu', e => e.preventDefault());
+
+// parado muito tempo na trilha: ela provoca (uma vez por período parado)
+setInterval(() => {
+  if ($('v-path').hidden || Date.now() - lastAct < 45000) return;
+  lastAct = Date.now(); face('idle-bob', 2200); const t = line('idle'); kate(t, 'irony'); speak([{ t, lang: 'pt', mood: 'irony' }]);
+}, 5000);
 
 /* ---------------- reconhecimento de fala ---------------- */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -209,11 +257,36 @@ const startLesson = i => {
   const kinds = ['ear', 'say', 'mc', 'tr', 'say', 'mc'];
   const q = pairs.map((p, k) => ({ k: kinds[k % kinds.length], p }));
   shuffle(u.p).slice(0, 4).forEach(p => q.push({ k: rnd(['tr', 'say']), p }));
-  L = { i, q, pos: 0, hearts: 5, errors: 0, combo: 0, earned: 0, retried: new Set() };
-  show('lesson'); renderEx();
-  const t = 'Lição: ' + u.t + '. Valendo.'; kate(t, 'normal'); speak([{ t, lang: 'pt' }]).then(() => { if (L && L.cur && (L.cur.k === 'say' || L.cur.k === 'ear')) sayEn(L.cur.p[0]); });
+  L = { i, q, pos: 0, hearts: 5, errors: 0, combo: 0, earned: 0, retried: new Set(), learn: 0 };
+  show('lesson'); renderLearn(true);
 };
-$('quit').onclick = () => { const t = 'Fugindo? Clássico.'; kate(t, 'irony'); speak([{ t, lang: 'pt', mood: 'irony' }]); L = null; renderPath(); show('path'); };
+
+/* Fase "Aprenda": cada frase com tradução e explicação da Kate, antes dos exercícios */
+const renderLearn = first => {
+  const { u } = allUnits[L.i], n = L.learn, [en, pt, tip] = u.p[n];
+  $('hearts').textContent = L.hearts;
+  $('progbar').style.width = (100 * n / u.p.length) + '%';
+  $('ex').innerHTML = `<div class="step">Aula · frase ${n + 1} de ${u.p.length}</div>
+    <div class="learn"><div class="prompt en" style="margin-top:0">${esc(en)}</div><div class="pt">${esc(pt)}</div>
+    <div class="tip"><b>Kate:</b><span>${esc(tip || '')}</span></div>
+    <div class="row"><button class="btn alt" id="hear">${SPK}Ouvir</button><button class="btn alt" id="slow">Devagar</button><button class="btn alt" id="why">Explicação</button></div></div>
+    <button class="btn wide" id="gotit" style="margin-top:14px">${n + 1 < u.p.length ? 'Entendi, próxima' : 'Entendi, bora pros exercícios'}</button>
+    <button class="btn alt wide" id="skip" style="margin-top:8px">Pular aula</button>`;
+  $('hear').onclick = () => sayEn(en);
+  $('slow').onclick = () => sayEn(en, true);
+  $('why').onclick = () => speak([{ t: tip, lang: 'pt', mood: 'tip' }]);
+  $('gotit').onclick = () => { L.learn++; if (L.learn < u.p.length) renderLearn(); else toExercises(); };
+  $('skip').onclick = toExercises;
+  const parts = [{ t: en, lang: 'en' }, { t: tip, lang: 'pt', mood: 'tip' }];
+  if (first) { kate(u.i, 'irony'); parts.unshift({ t: u.i, lang: 'pt', mood: 'irony' }); } else kate(rnd(['Presta atenção.', 'Anota aí.', 'Essa é boa.', 'Olha essa.']), 'normal');
+  speak(parts);
+};
+const toExercises = () => {
+  const t = line('learnStart'); kate(t, 'irony');
+  renderEx();
+  speak([{ t, lang: 'pt', mood: 'irony' }]).then(() => { if (L && L.cur && L.pos === 0 && (L.cur.k === 'say' || L.cur.k === 'ear')) sayEn(L.cur.p[0]); });
+};
+$('quit').onclick = () => { react('quit', 'irony'); L = null; renderPath(); show('path'); };
 
 const options = (field, right) => {
   const pool = allUnits[L.i].u.p.map(p => p[field]).filter(x => x !== right);

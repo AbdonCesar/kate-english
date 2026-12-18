@@ -1,6 +1,6 @@
 # Kate English Coach
 
-App instalável (PWA) para brasileiros aprenderem a falar inglês com a Kate, uma gambá de desenho sem paciência.
+App instalável (PWA) para brasileiros aprenderem a falar inglês com a Kate, uma arara metida de desenho sem paciência.
 
 - Trilha do básico (A1) ao avançado (B2): 16 lições, com repetir em voz alta, ouvir, escolher e traduzir.
 - A Kate fala em português do Brasil, grita quando você erra e é irônica quando você acerta.
@@ -22,3 +22,10 @@ Modelo: huggingface.co/fastrtc/kokoro-onnx. Requer `pip install kokoro-onnx soun
 Funciona melhor no Chrome para Android. Para instalar: menu ⋮ → Adicionar à tela inicial.
 
 Arquivos: `index.html` (tela), `style.css`, `app.js` (lógica), `data.js` (lições e falas da Kate), `audio.js` + `audio/` (voz gravada), `sw.js` (offline), `manifest.json`.
+
+## Como a lição funciona
+1. **Aula**: a Kate apresenta a unidade e explica cada frase (inglês, tradução e dica), com Ouvir, Devagar e Explicação.
+2. **Exercícios**: ouvir, falar, múltipla escolha e tradução. Errou, ela grita.
+
+## Mexa na Kate
+Toque = provoca · dois toques = dança · segurar = cafuné · arrastar = ela se irrita · os olhos seguem o dedo.
