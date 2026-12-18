@@ -59,18 +59,19 @@ const chunks = t => { const out = []; let cur = ''; for (const w of t.split(' ')
 const ttsUrl = (t, lang) => 'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=' + (lang === 'en' ? 'en' : 'pt-BR') + '&q=' + encodeURIComponent(t);
 let onlineId = 0;
 const onlineSpeak = (list, id, done, fallback) => {
-  const q = []; list.forEach(p => chunks(p.t).forEach(c => q.push({ c, p })));
+  // 1º áudio offline gravado (audio.js); se a frase não tiver gravação, voz online do Google
+  const q = []; list.forEach(p => { const f = (self.AUDIO || {})[p.lang + '|' + p.t]; if (f) q.push({ f, p }); else chunks(p.t).forEach(c => q.push({ c, p })); });
   let i = 0;
   const next = () => {
     if (id !== onlineId) return;
     if (i >= q.length) { $('mascot').classList.remove('talk'); return done(); }
-    const { c, p } = q[i++], m = OMOOD[p.mood || 'normal'];
-    player.src = ttsUrl(c, p.lang);
+    const { c, f, p } = q[i++], m = f ? OMOOD.normal : OMOOD[p.mood || 'normal']; // emoção já vem gravada no arquivo offline
+    player.src = f || ttsUrl(c, p.lang);
     const rate = m.r * (p.lang === 'en' ? +st.rate / 0.95 : 1) * (p.slow ? 0.75 : 1);
     player.preservesPitch = player.mozPreservesPitch = player.webkitPreservesPitch = m.keep || !!p.slow;
     player.onended = next;
-    player.onerror = () => { slog('Voz online falhou (sem internet?). Tentando a voz do aparelho.'); onlineId++; fallback(); };
-    player.play().then(() => { player.playbackRate = rate; $('mascot').classList.add('talk'); if (i === 1) slog('Voz online tocando (' + p.lang + ')'); })
+    player.onerror = () => { slog((f ? 'Áudio offline falhou.' : 'Voz online falhou (sem internet?).') + ' Tentando a voz do aparelho.'); onlineId++; fallback(); };
+    player.play().then(() => { player.playbackRate = rate; $('mascot').classList.add('talk'); if (i === 1) slog((f ? 'Voz offline' : 'Voz online') + ' tocando (' + p.lang + ')'); })
       .catch(e => { slog('Voz online bloqueada: ' + e.name); if (e.name === 'NotAllowedError') { $('mascot').classList.remove('talk'); done(); } else { onlineId++; fallback(); } });
   };
   next();
@@ -411,7 +412,8 @@ const renderSnd = () => {
   const info = [
     ['Voz no navegador', WS ? 'sim' : 'NÃO (use o Chrome)'],
     ['Vozes instaladas', voices.length + ' (português: ' + pt + ', inglês: ' + en + ')'],
-    ['Motor de voz', st.engine === 'device' ? 'aparelho' : 'online (Google)'],
+    ['Motor de voz', st.engine === 'device' ? 'aparelho' : 'Kate offline + online'],
+    ['Áudios offline', Object.keys(self.AUDIO || {}).length + ' frases gravadas'],
     ['Microfone', SR ? 'sim' : 'NÃO (use o Chrome)'],
     ['Aberto como', matchMedia('(display-mode: standalone)').matches ? 'app instalado' : 'página do navegador'],
     ['Navegador', (navigator.userAgent.match(/(SamsungBrowser|Chrome|Firefox|Safari)\/[\d.]+/) || ['?'])[0]]
@@ -450,5 +452,5 @@ document.querySelector('nav [data-v="set"]').addEventListener('click', () => { l
 
 /* ---------------- início ---------------- */
 showStats(); renderPath(); startChat(); kate(line('hello'), 'irony');
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

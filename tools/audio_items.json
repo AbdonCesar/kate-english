@@ -1,0 +1,797 @@
+[
+ {
+  "lang": "pt",
+  "text": "Lição: Cumprimentos. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Hello, how are you?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'm fine, thank you.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "My name is Roberto.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Nice to meet you.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Good morning.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "See you tomorrow.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Sobre mim. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I am from Brazil.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I am forty-three years old.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I work in technology.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I like coffee.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I speak a little English.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I don't understand.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Números e horas. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "What time is it?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "It's three o'clock.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "The meeting is at ten.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I need five minutes.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "How much is it?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Today is Monday.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Sobrevivência. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Can you repeat, please?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Speak slowly, please.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Where is the bathroom?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'm sorry, I'm late.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Thank you very much.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Excuse me.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Rotina. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I wake up at six.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I usually work from home.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I have a lot of meetings.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I go to the gym on Mondays.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'm tired today.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "What do you do?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Passado. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I traveled last week.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Yesterday I worked a lot.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Did you get my email?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I didn't see the message.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We had a good meeting.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Where did you go?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Viagem. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I have a reservation.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'd like a window seat.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Is breakfast included?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "My flight was cancelled.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "How do I get downtown?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Can I have the check, please?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Restaurante e compras. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'd like a coffee, please.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Do you have a table for two?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Can I pay by card?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "This is too expensive.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "What do you recommend?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'm just looking, thanks.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Reuniões. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's get started.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Could you share your screen?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let me walk you through the next steps.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Does that make sense?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'll follow up by email.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's schedule a call next week.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Implantação com cliente. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "The rollout will take three weeks.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We need to set up the travel policy.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Who is responsible for approvals?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We'll train your team on Friday.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Is this deadline realistic?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's go live on the first of the month.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Resolvendo problemas. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I completely understand your concern.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We're looking into it right now.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'll keep you posted.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "It won't happen again.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Could you send me a screenshot?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Thanks for your patience.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Dando opinião. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "In my opinion, it's a good idea.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'm not sure about that.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I agree with you.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "That's a fair point.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "What do you think?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "It depends on the budget.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Negociação. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We're willing to offer a discount.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "That's the best we can do.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's meet halfway.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Can we revisit the terms?",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'll need to run it by my manager.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We have a deal.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Phrasal verbs. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's go over the numbers.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We need to figure it out.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Don't give up.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'll look into it.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "They called off the meeting.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Can you fill me in?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Expressões nativas. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "It's not rocket science.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's touch base tomorrow.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "We're on the same page.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "It's a win-win situation.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "I'm swamped this week.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let's keep it short.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição: Apresentações. Valendo.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Today I'm going to talk about our results.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "As you can see on this slide.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Revenue grew by twenty percent.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Let me give you an example.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "To sum up, we're on track.",
+  "mood": "normal"
+ },
+ {
+  "lang": "en",
+  "text": "Are there any questions?",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "PUTA MERDA! ISSO NÃO É INGLÊS, É CENA DE CRIME!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO! O PAPAGAIO DA MINHA AVÓ FALA MELHOR QUE ISSO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA! O SHAKESPEARE SE REVIROU NO TÚMULO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "QUE MERDA FOI ESSA? GOOGLE TRADUTOR DE RESSACA?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PUTA QUE PARIU! ATÉ O ESTAGIÁRIO PERCEBEU ESSA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CACETE! ESSA FRASE PRECISA DE UTI!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "JESUS AMADO! ESSA FRASE PRECISA DE AMBULÂNCIA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "NÃO, NÃO, NÃO! PARABÉNS, VOCÊ INVENTOU UM IDIOMA NOVO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! MEU GATO ERRA MENOS, E ELE É UM GATO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "AI MEUS OUVIDOS! ISSO É INGLÊS DO JOEL SANTANA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! E COM CONFIANÇA, AINDA POR CIMA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Olha só, gramática de verdade. Quem é você e o que fez com meu aluno?",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Certo. Não deixa subir à cabeça.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Ora, ora. Alguém estudou. Ou deu sorte.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Nada mal. Só fiquei levemente decepcionada.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Perfeito. Marca a data, isso não vai se repetir tanto.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Tá bom. Foi bom. Odeio admitir.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Ah, então você sabe inglês. Interessante.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Liso. Quase nativo. Quase.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Porra, essa foi boa. Quem soprou pra você?",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Vou fingir que não fiquei impressionada.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Três seguidas? Tá bom, exibido.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Combo! Virou palestrante do TED agora?",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Pegando fogo. Não vai cagar tudo agora.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "ACABARAM AS VIDAS, PORRA! VAI BEBER ÁGUA E VOLTA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "FIM DE JOGO! FOI UM BELO DESASTRE!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Lição feita. Tô quase orgulhosa. Não conta pra ninguém.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Sobreviveu. Amanhã tem mais, não foge.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Puta merda, você terminou mesmo.",
+  "mood": "happy"
+ },
+ {
+  "lang": "pt",
+  "text": "Ei! Tira o dedo de mim e vai estudar.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Tá me cutucando por quê? Fala inglês!",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Eu sou uma gambá, não um botão. Mas pode continuar.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Mais um toque e eu solto o cheiro, hein.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Porra, que carência. Vai fazer a lição.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Sim, sou linda. Agora estuda.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Voltou? Achei que tinha desistido.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Bora. Hoje eu tô sem paciência.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Escolhe uma lição. E não me envergonha.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "O certo é:",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "Fugindo? Clássico.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU, PORRA! O CERTO É:",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Agora sim. Quase nativo.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Teste de voz. Um, dois, três.",
+  "mood": "normal"
+ },
+ {
+  "lang": "pt",
+  "text": "EM INGLÊS! EU GAGUEJEI?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "EM INGLÊS, PORRA! ISSO AQUI NÃO É CHURRASCO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Sem chave da API eu não converso. Vai em Ajustes.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Não saiu som? Vai em Ajustes, Teste de som.",
+  "mood": "irony"
+ }
+]
