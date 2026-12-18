@@ -118,7 +118,7 @@ const deviceSpeak = (list, res) => {
 };
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
-/* ---------------- mascote: Kate, a arara ---------------- */
+/* ---------------- mascote: Kate, a diva ---------------- */
 const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob'];
 const M = $('mascot');
 let faceT;
@@ -135,6 +135,24 @@ const kate = (text, mood) => {
   face(f, mood === 'shout' ? 2600 : 2200);
 };
 const react = (cat, mood, faceName) => { const t = line(cat); kate(t, mood); if (faceName) face(faceName, 2600); speak([{ t, lang: 'pt', mood }]); };
+
+// imagem própria como mascote (fica só no aparelho, em localStorage)
+const cimg = document.createElement('img'); cimg.className = 'cimg'; cimg.alt = ''; M.appendChild(cimg);
+const applyMascotImg = () => { const d = localStorage.getItem('kate-img'); if (d) cimg.src = d; M.classList.toggle('custom', !!d); };
+applyMascotImg();
+$('mimg').onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  const img = new Image();
+  img.onload = () => {
+    const k = Math.min(1, 360 / Math.max(img.width, img.height)), c = document.createElement('canvas');
+    c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    try { localStorage.setItem('kate-img', c.toDataURL('image/png')); } catch (x) { localStorage.setItem('kate-img', c.toDataURL('image/jpeg', 0.85)); }
+    URL.revokeObjectURL(img.src); applyMascotImg(); const t = 'Gostou do meu visual novo? Agora estuda.'; kate(t, 'flirt'); speak([{ t, lang: 'pt', mood: 'flirt' }]);
+  };
+  img.src = URL.createObjectURL(f); e.target.value = '';
+};
+$('mimgoff').onclick = () => { localStorage.removeItem('kate-img'); applyMascotImg(); };
 
 // olhos seguem o dedo/mouse pela tela inteira
 const pupils = M.querySelector('.pupils');

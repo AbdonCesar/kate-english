@@ -21,12 +21,12 @@ button{cursor:pointer}
 .mascot svg{width:100%;height:100%;overflow:visible}
 .mascot .body{transform-origin:70px 140px;transition:transform .25s}
 .mascot .head{transform-origin:70px 80px;transition:transform .3s}
-.mascot .tail{transform-origin:70px 118px;animation:wag 3s ease-in-out infinite}
+.mascot .tail{transform-origin:92px 112px;animation:wag 3s ease-in-out infinite}
 @keyframes wag{50%{transform:rotate(6deg)}}
-.mascot .wl{transform-origin:44px 76px;transition:transform .2s}
-.mascot .wr{transform-origin:96px 76px;transition:transform .2s}
-.mascot .crest{transform-origin:70px 26px;transition:transform .2s}
-.mascot .jaw{transform-origin:70px 70px}
+.mascot .wl{transform-origin:58px 89px;transition:transform .2s}
+.mascot .wr{transform-origin:82px 89px;transition:transform .2s}
+.mascot .crest{transform-origin:65px 38px;transition:transform .2s}
+.mascot .jaw{transform-origin:70px 72px}
 .mascot.talk .jaw{animation:jaw .18s infinite alternate}
 @keyframes jaw{to{transform:translateY(4px) scaleY(1.4)}}
 .mascot .pupils{transition:transform .12s}
@@ -35,7 +35,7 @@ button{cursor:pointer}
 .mascot.wink .lid-r{transform:scaleY(1)}
 .mascot .brow{opacity:0;transition:opacity .15s}
 .mascot .blush{opacity:0;transition:opacity .3s}
-.mascot .shades{transform:translateY(-22px) scale(.92);transform-origin:70px 50px;transition:transform .35s cubic-bezier(.5,1.8,.5,1)}
+.mascot .shades{transform:translateY(-30px) scale(.9);transform-origin:70px 50px;transition:transform .35s cubic-bezier(.5,1.8,.5,1)}
 /* estados */
 .mascot.angry .brow{opacity:1}
 .mascot.angry .crest{transform:scaleY(1.35) rotate(-4deg)}
@@ -160,3 +160,19 @@ html{scroll-padding-bottom:96px}
 .learn .tip b{color:var(--coral);flex:none}
 .learn .pt{color:var(--soft);font-size:17px;margin-top:-6px}
 .step{color:var(--soft);font-weight:700;font-size:14px}
+
+/* mascote com imagem do usuário (salva só no aparelho) */
+.mascot .cimg{display:none;width:100%;height:100%;object-fit:contain;transform-origin:50% 90%;pointer-events:none;-webkit-user-drag:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.mascot.custom svg{display:none}.mascot.custom .cimg{display:block;animation:sway 4s ease-in-out infinite}
+.mascot.custom.talk .cimg{animation:talkpulse .3s infinite alternate}
+.mascot.custom.angry .cimg{animation:shake .1s 8;filter:drop-shadow(0 0 10px #ff3b3b) saturate(1.4)}
+.mascot.custom.happy .cimg{animation:hop .45s 2}
+.mascot.custom.cool .cimg{transform:rotate(-6deg) scale(1.04)}
+.mascot.custom.flirt .cimg{transform:rotate(8deg);filter:drop-shadow(0 0 12px #ff7aa2)}
+.mascot.custom.roll .cimg{transform:rotate(-8deg)}
+.mascot.custom.dance .cimg{animation:dance .35s 6 alternate}
+.mascot.custom.annoyed .cimg{transform:rotate(-12deg) scale(.95)}
+.mascot.custom.cafune .cimg{animation:nuzzle .5s infinite alternate;filter:drop-shadow(0 0 12px #ff7aa2)}
+.mascot.custom.idle-bob .cimg{animation:bob 1s 2}
+@keyframes sway{50%{transform:rotate(2deg)}}
+@keyframes talkpulse{to{transform:scale(1.03) translateY(-2px)}}

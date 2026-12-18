@@ -16,13 +16,15 @@ os.makedirs(os.path.join(ROOT, 'audio'), exist_ok=True)
 
 # emoção embutida no arquivo: velocidade da voz + ajuste de tom e volume no ffmpeg
 MOOD = {
-  'shout': dict(speed=1.15, pitch=1.14, vol=1.6),
-  'irony': dict(speed=0.92, pitch=0.95, vol=1.0),
-  'happy': dict(speed=1.05, pitch=1.06, vol=1.1),
-  'normal': dict(speed=1.0, pitch=1.0, vol=1.0),
-  'flirt': dict(speed=0.88, pitch=1.03, vol=1.0),
-  'tip': dict(speed=1.04, pitch=0.98, vol=1.0),
+  'shout': dict(speed=1.12, pitch=1.10, vol=1.6),
+  'irony': dict(speed=0.88, pitch=0.95, vol=1.0),
+  'happy': dict(speed=1.0, pitch=1.03, vol=1.1),
+  'normal': dict(speed=0.95, pitch=0.97, vol=1.0),
+  'flirt': dict(speed=0.82, pitch=0.95, vol=1.0),
+  'tip': dict(speed=1.0, pitch=0.97, vol=1.0),
 }
+# voz mais quente e grave: realça graves, suaviza agudos (menos "robô", mais "rádio da madrugada")
+WARM = "bass=g=4:f=180,treble=g=-3:f=6000"
 def speakable(t):
   # gritos estão em MAIÚSCULAS na tela; a voz lê melhor em minúsculas
   return t[0] + t[1:].lower() if t.isupper() else t
@@ -30,7 +32,7 @@ def speakable(t):
 amap = {}
 for it in items:
   key = it['lang'] + '|' + it['text']
-  name = hashlib.md5((key + '|' + it['mood']).encode()).hexdigest()[:10] + '.mp3'
+  name = hashlib.md5((key + '|' + it['mood'] + '|v2').encode()).hexdigest()[:10] + '.mp3'
   out = os.path.join(ROOT, 'audio', name)
   amap[key] = 'audio/' + name
   if os.path.exists(out):
@@ -39,11 +41,11 @@ for it in items:
   # variação pequena e fixa por frase: soa menos robótico que velocidade sempre igual
   j = (int(name[:4], 16) % 9 - 4) / 100
   m['speed'] = round(m['speed'] * (1 + j), 3)
-  voice, lang = ('pf_dora', 'pt-br') if it['lang'] == 'pt' else ('af_heart', 'en-us')
+  voice, lang = ('pf_dora', 'pt-br') if it['lang'] == 'pt' else ('af_bella', 'en-us')
   s, sr = k.create(speakable(it['text']), voice=voice, speed=m['speed'], lang=lang)
   with tempfile.NamedTemporaryFile(suffix='.wav') as w:
     sf.write(w.name, s, sr)
-    af = f"asetrate={int(sr*m['pitch'])},aresample={sr},atempo={1/m['pitch']:.4f},volume={m['vol']},alimiter=limit=0.95"
+    af = f"asetrate={int(sr*m['pitch'])},aresample={sr},atempo={1/m['pitch']:.4f},volume={m['vol']},"+(WARM+',' if it['mood']!='shout' else '')+f"alimiter=limit=0.95"
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w.name, '-af', af, '-ac', '1', '-ar', '24000', '-b:a', '48k', out], check=True)
   print('ok', it['mood'], it['text'][:50])
 

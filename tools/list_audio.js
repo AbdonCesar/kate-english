@@ -11,6 +11,6 @@ Object.entries(ctx.LINES).forEach(([cat, arr]) => arr.forEach(l => add('pt', l[0
 // falas fixas usadas no app.js
 [['O certo é:', 'normal'], ['Fugindo? Clássico.', 'irony'], ['ERROU, PORRA! O CERTO É:', 'shout'], ['Agora sim. Quase nativo.', 'irony'],
  ['Teste de voz. Um, dois, três.', 'normal'], ['EM INGLÊS! EU GAGUEJEI?', 'shout'], ['EM INGLÊS, PORRA! ISSO AQUI NÃO É CHURRASCO!', 'shout'],
- ['Sem chave da API eu não converso. Vai em Ajustes.', 'irony'], ['Não saiu som? Vai em Ajustes, Teste de som.', 'irony']].forEach(([t, m]) => add('pt', t, m));
+ ['Sem chave da API eu não converso. Vai em Ajustes.', 'irony'], ['Não saiu som? Vai em Ajustes, Teste de som.', 'irony'], ['Gostou do meu visual novo? Agora estuda.', 'flirt']].forEach(([t, m]) => add('pt', t, m));
 add('en', 'Nice to meet you.', 'normal');
 process.stdout.write(JSON.stringify(items, null, 1));

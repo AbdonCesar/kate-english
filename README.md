@@ -1,6 +1,6 @@
 # Kate English Coach
 
-App instalável (PWA) para brasileiros aprenderem a falar inglês com a Kate, uma arara metida de desenho sem paciência.
+App instalável (PWA) para brasileiros aprenderem a falar inglês com a Kate, uma diva metida de desenho sem paciência.
 
 - Trilha do básico (A1) ao avançado (B2): 16 lições, com repetir em voz alta, ouvir, escolher e traduzir.
 - A Kate fala em português do Brasil, grita quando você erra e é irônica quando você acerta.
@@ -29,3 +29,6 @@ Arquivos: `index.html` (tela), `style.css`, `app.js` (lógica), `data.js` (liç�
 
 ## Mexa na Kate
 Toque = provoca · dois toques = dança · segurar = cafuné · arrastar = ela se irrita · os olhos seguem o dedo.
+
+## Mascote personalizada
+Em Ajustes, "Usar minha imagem" troca a mascote por uma imagem do seu celular. Fica salva só no aparelho (localStorage) e nunca é enviada ao repositório.
