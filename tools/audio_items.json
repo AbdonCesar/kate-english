@@ -2061,6 +2061,606 @@
  },
  {
   "lang": "pt",
+  "text": "Cumprimentou bonito. Até eu fiquei cumprimentada.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Hello perfeito. Já pode dar oi pro gringo sem suar.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Isso, educadinho. Gosto de homem educado.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "NEM DAR OI VOCÊ SABE? COMO VOCÊ ME CONQUISTOU?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, É CUMPRIMENTO! É A PRIMEIRA COISA QUE SE FALA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU O OI! O GRINGO JÁ FOI EMBORA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Falou de você sem gaguejar. Seu assunto favorito, né?",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Gostei de te conhecer. Em inglês então, nossa.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Apresentação nota dez. Me apresenta pra sua mãe.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "NÃO SABE FALAR NEM DE VOCÊ MESMO? AÍ É DEMAIS!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, É SUA VIDA! VOCÊ ESTAVA LÁ!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU SOBRE VOCÊ! VAI FAZER TERAPIA E VOLTA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou o número. Agora só falta acertar o horário das reuniões.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Contou direitinho. Pode contar comigo também.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Pontual na resposta. Milagre.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU O NÚMERO! POR ISSO VOCÊ CHEGA ATRASADO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, É SÓ CONTAR! CRIANÇA DE TRÊS ANOS CONTA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "NÚMERO ERRADO! VOU TE DAR NOTA ZERO, QUE É O ÚNICO QUE VOCÊ ACERTA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Sobreviveu. Não vai morrer de fome no aeroporto.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Já pode se perder em Nova York com dignidade.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Seu eu do futuro, perdido na rua, agradece.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! VOCÊ VAI MORRER PERDIDO EM ORLANDO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "MERDA! ISSO É FRASE DE EMERGÊNCIA, AMOR!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! VAI TER QUE APONTAR E FAZER MÍMICA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou a rotina. Agora só falta ter uma.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Presente simples, simples assim. Gostei.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Tua rotina em inglês ficou mais bonita que a real.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU A ROTINA! O ESSE DA TERCEIRA PESSOA, CARALHO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "NÃO! VOCÊ FAZ ISSO TODO DIA E ERRA?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! ROTINA É REPETIÇÃO, IGUAL SEU ERRO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Mandou bem no passado. Já o seu passado, sei não.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Verbo no passado certinho. Tô impressionada.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Isso! Agora esquece a ex e foca no inglês.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU O PASSADO! ONDE ESTÁ O E-DÊ, PORRA?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "NÃO! O PASSADO TE CONDENA, AMOR!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! ATÉ SEU PASSADO TÁ COM VERGONHA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Pode embarcar. Me leva junto?",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. A imigração te deixa passar. Eu também.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa viagem, gato. Em inglês perfeito.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! VOCÊ ACABA DE SER DEPORTADO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, PERDEU O VOO POR CAUSA DO INGLÊS!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! VAI FICAR PRESO NA ALFÂNDEGA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Pediu certinho. Agora paga meu jantar.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Gastar dinheiro em inglês você aprende rápido, né?",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. O garçom te ama. Eu, um pouquinho.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! VAI COMER O QUE NÃO PEDIU!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA! O GARÇOM CUSPIU NO SEU PRATO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! VOCÊ PEDIU UMA SOPA E VEIO UM SAPATO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Falou como gente grande na reunião. Gostei do terninho.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Pode até ligar a câmera agora.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. O chefe gringo tá anotando seu nome.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU NA REUNIÃO! TODO MUNDO OUVIU!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, VOCÊ ESQUECEU DE TIRAR O MUDO... DA BURRICE!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! VOLTA A CÂMERA PRO MUDO, PELO AMOR!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Implantação perfeita. O cliente assina e eu também.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Esse é seu trabalho, então não fez mais que a obrigação.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Cliente feliz, Kate feliz.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! O CLIENTE CANCELOU O CONTRATO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, É SEU TRABALHO! VOCÊ FAZ ISSO TODO DIA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! VAI TER QUE EXPLICAR PRO CHEFE!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Resolveu. Resolve os meus também?",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Cliente bravo vira cliente apaixonado.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Apagou o incêndio sem se queimar.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! O PROBLEMA AGORA É VOCÊ!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, PIOROU O PROBLEMA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! ABRE UM CHAMADO PRA SUA CABEÇA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Opinião bem dada. Ainda discordo, mas com respeito.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Gosto de homem que se posiciona.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Agora pode discordar do chefe com classe.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! SUA OPINIÃO FOI REJEITADA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, NEM OPINAR VOCÊ SABE?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! GUARDA SUA OPINIÃO PRA VOCÊ!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Falou bonito na chamada. Liga mais vezes.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Pode desligar o mudo, gato.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Conexão perfeita. A nossa também.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! A LIGAÇÃO CAIU DE VERGONHA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, VOCÊ TÁ NO MUDO OU SÓ CALADO DE BURRO?",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! FINGE QUE A INTERNET CAIU!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Small talk perfeito. Conversa fiada é contigo mesmo.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Já pode falar do tempo com o gringo.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Charmoso até no papo furado.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU ATÉ A CONVERSA FIADA? É FIADA, AMOR!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, É SÓ FALAR DO TEMPO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! SILÊNCIO CONSTRANGEDOR NO ELEVADOR!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Fechou negócio. Agora negocia comigo.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Esse desconto aí eu dava.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Negociador safado. Gostei.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! PERDEU DINHEIRO NA NEGOCIAÇÃO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, DEU DESCONTO DE CEM POR CENTO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! O CLIENTE TE ENGOLIU!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Phrasal verb certinho. Tô até corada.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Nem nativo usa tão bem.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Não desiste, não give up.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU A PREPOSIÇÃO! MUDA TUDO, CARALHO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "NÃO! PHRASAL VERB ERRADO É FRASE SEM SENTIDO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! VAI TER QUE LOOK UP NO DICIONÁRIO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Falou igual nativo. Arrepiei.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Que sotaque gostoso.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Agora sim, piece of cake.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! O NATIVO RIU DA SUA CARA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, TRADUZIU AO PÉ DA LETRA DE NOVO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! ISSO NÃO É EXPRESSÃO, É ACIDENTE!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Apresentação de gala. Aplaudi de pé.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. O palco é seu, gato.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Até eu prestei atenção.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU NO PALCO! A PLATEIA DORMIU!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, ESQUECEU O SLIDE E O INGLÊS!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! DESLIGA O PROJETOR E SAI CORRENDO!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Feedback elegante. Dá um feedback pra mim também?",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Acertou. Sincero sem ser grosso. Raro.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Falou duro e com carinho. Do jeito que eu gosto.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! O FEEDBACK VIROU BRIGA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "PORRA, FOI GROSSO EM INGLÊS!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! AGORA VAI PRECISAR DE RH!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "Se eu fosse você, me casava comigo. Acertou.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "Condicional perfeita. Would you marry me? Brincadeira.",
+  "mood": "irony"
+ },
+ {
+  "lang": "pt",
+  "text": "Boa. Se continuar assim, eu te dou estrela.",
+  "mood": "flirt"
+ },
+ {
+  "lang": "pt",
+  "text": "ERROU! SE VOCÊ ESTUDASSE, NÃO ERRARIA!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "CARALHO, IF COM WOULD NÃO MISTURA ASSIM!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
+  "text": "ERRADO! HIPOTETICAMENTE, VOCÊ É UM DESASTRE!",
+  "mood": "shout"
+ },
+ {
+  "lang": "pt",
   "text": "O certo é:",
   "mood": "normal"
  },

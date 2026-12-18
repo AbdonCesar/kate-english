@@ -119,22 +119,28 @@ const deviceSpeak = (list, res) => {
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
 /* ---------------- mascote: Kate, a diva ---------------- */
-const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob'];
+const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob', 'finger', 'tongue', 'bite', 'kiss', 'facepalm', 'shimmy'];
+const EMO = { finger: '🖕', tongue: '😛', bite: '🫦', kiss: '😘', facepalm: '🤦‍♀️', shimmy: '💃', dance: '💃', angry: '😡', flirt: '😏', cafune: '🥰', annoyed: '😤', cool: '😎', roll: '🙄' };
+// gestos por situação; o dedo do meio some no modo boca limpa
+const GEST = { wrong: ['finger', 'tongue', 'facepalm', 'finger'], right: ['bite', 'kiss', 'shimmy', 'flirt', 'cool'], combo: ['shimmy', 'kiss', 'bite'], noheart: ['finger', 'facepalm'], poke: ['tongue', 'bite', 'kiss', 'roll'], drag: ['finger', 'annoyed'], quit: ['tongue', 'finger', 'kiss'] };
+const gest = k => { let a = GEST[k] || []; if (st.mouth === 'clean') a = a.filter(x => x !== 'finger'); return a.length ? rnd(a) : null; };
 const M = $('mascot');
+const gpop = document.createElement('span'); gpop.className = 'gpop'; M.appendChild(gpop);
 let faceT;
 const face = (m, ms = 1800) => {
-  M.classList.remove(...STATES);
+  M.classList.remove(...STATES); gpop.classList.remove('on');
   void M.offsetWidth; if (m) M.classList.add(m);
+  if (m && M.classList.contains('custom') && EMO[m]) { gpop.textContent = EMO[m]; gpop.classList.add('on'); }
   clearTimeout(faceT); faceT = setTimeout(() => M.classList.remove(...STATES), ms);
 };
 // mood: shout (grito), happy, irony, flirt, normal
-const kate = (text, mood) => {
+const kate = (text, mood, g) => {
   const r = $('react'); r.textContent = text;
   r.classList.toggle('shout', mood === 'shout'); r.classList.toggle('flirt', mood === 'flirt');
   const f = mood === 'shout' ? 'angry' : mood === 'happy' ? rnd(['happy', 'cool', 'flirt']) : mood === 'irony' ? rnd(['roll', 'cool']) : mood === 'flirt' ? 'flirt' : null;
-  face(f, mood === 'shout' ? 2600 : 2200);
+  face(g || f, g ? 2800 : mood === 'shout' ? 2600 : 2200);
 };
-const react = (cat, mood, faceName) => { const t = line(cat); kate(t, mood); if (faceName) face(faceName, 2600); speak([{ t, lang: 'pt', mood }]); };
+const react = (cat, mood, faceName) => { const t = line(cat); kate(t, mood, faceName || gest(cat)); speak([{ t, lang: 'pt', mood }]); };
 
 // imagem própria como mascote (fica só no aparelho, em localStorage)
 const cimg = document.createElement('img'); cimg.className = 'cimg'; cimg.alt = ''; M.appendChild(cimg);
@@ -173,18 +179,18 @@ let down = null, lastTap = 0, tapT, longT, dragged = false, lastAct = Date.now()
 M.addEventListener('pointerdown', e => {
   down = { x: e.clientX, y: e.clientY, t: Date.now() }; dragged = false;
   try { M.setPointerCapture(e.pointerId); } catch (x) {}
-  longT = setTimeout(() => { if (down && !dragged) { down.long = true; react('cafune', 'flirt'); M.classList.add('cafune'); } }, 550);
+  longT = setTimeout(() => { if (down && !dragged) { down.long = true; react('cafune', 'flirt', rnd(['cafune', 'bite'])); M.classList.add('cafune'); } }, 550);
 });
 M.addEventListener('pointermove', e => {
   if (!down || dragged || down.long) return;
-  if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 28) { dragged = true; clearTimeout(longT); react('drag', 'shout', 'annoyed'); if (navigator.vibrate) navigator.vibrate(60); }
+  if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 28) { dragged = true; clearTimeout(longT); react('drag', 'shout'); if (navigator.vibrate) navigator.vibrate(60); }
 });
 const up = () => {
   clearTimeout(longT); if (!down) return;
   const wasLong = down.long; down = null; M.classList.remove('cafune');
   if (wasLong || dragged) return;
   const now = Date.now();
-  if (now - lastTap < 320) { clearTimeout(tapT); lastTap = 0; react('dance', 'happy', 'dance'); return; }
+  if (now - lastTap < 320) { clearTimeout(tapT); lastTap = 0; react('dance', 'happy', rnd(['dance', 'shimmy'])); return; }
   lastTap = now;
   tapT = setTimeout(() => react('poke', rnd(['irony', 'flirt'])), 330);
 };
@@ -359,24 +365,27 @@ const renderEx = () => {
   if ($('check')) $('check').onclick = () => { const a = $('ans').value.trim(); if (a) judge(score(en, a) >= 0.8, a); };
 };
 
+// fala da lição atual (acerto/erro ligados ao assunto)
+const unitLine = k => { const u = allUnits[L.i].u, b = (typeof UNIT_LINES !== 'undefined' && UNIT_LINES[u.t]) || null; if (!b) return null; let a = b[k]; if (st.mouth === 'clean') a = a.filter(x => !x[1]); return a.length ? rnd(a)[0] : null; };
 const judge = (ok, said) => {
   const ex = L.cur, [en] = ex.p;
   ['mic', 'check', 'typeit'].forEach(i => { if ($(i)) $(i).disabled = true; });
   if (ok) {
     L.combo++; L.earned += 10; st.xp += 10; save(); showStats();
-    const t = L.combo >= 3 && L.combo % 3 === 0 ? line('combo') : line('right');
-    kate(t, 'happy');
+    const isCombo = L.combo >= 3 && L.combo % 3 === 0, ul = unitLine('ok');
+    const t = isCombo ? line('combo') : ul && Math.random() < 0.6 ? ul : line('right');
+    kate(t, 'happy', gest(isCombo ? 'combo' : 'right'));
     $('fb').innerHTML = `<div class="fb good"><b>Certo!</b>${said && words(said).join(' ') !== words(en).join(' ') ? '<span class="muted">Forma ideal: ' + esc(en) + '</span>' : ''}</div><button class="btn ok wide" id="next" style="margin-top:12px">Continuar</button>`;
     speak([{ t, lang: 'pt', mood: rnd(['irony', 'happy']) }]);
   } else {
     L.combo = 0; L.errors++; L.hearts--;
     $('hearts').textContent = L.hearts;
     if (!L.retried.has(L.pos)) { L.retried.add(L.q.length); L.q.push({ k: ex.k === 'say' ? 'say' : 'tr', p: ex.p }); }
-    const t = line('wrong');
-    kate(t, 'shout');
-    $('fb').innerHTML = `<div class="fb bad"><b>${esc(t)}</b>O certo é:<div class="ans">${esc(en)}</div>${said ? '<span class="muted">Você disse: ' + esc(said) + '</span>' : ''}</div><button class="btn hot wide" id="next" style="margin-top:12px">Continuar</button>`;
+    const ul = unitLine('ko'), t = ul && Math.random() < 0.6 ? ul : line('wrong'), tip = ex.p[2];
+    kate(t, 'shout', gest('wrong'));
+    $('fb').innerHTML = `<div class="fb bad"><b>${esc(t)}</b>O certo é:<div class="ans">${esc(en)}</div>${tip ? '<span class="muted">' + esc(tip) + '</span>' : ''}${said ? '<span class="muted">Você disse: ' + esc(said) + '</span>' : ''}</div><button class="btn hot wide" id="next" style="margin-top:12px">Continuar</button>`;
     if (navigator.vibrate) navigator.vibrate([120, 60, 120]);
-    speak([{ t, lang: 'pt', mood: 'shout' }, { t: 'O certo é:', lang: 'pt' }, { t: en, lang: 'en', slow: true }]);
+    speak([{ t, lang: 'pt', mood: 'shout' }, { t: 'O certo é:', lang: 'pt' }, { t: en, lang: 'en', slow: true }].concat(tip ? [{ t: tip, lang: 'pt', mood: 'tip' }] : []));
   }
   $('next').onclick = () => {
     if (L.hearts <= 0) return fail();
@@ -399,7 +408,7 @@ const finish = () => {
   $('back').onclick = () => { L = null; renderPath(); show('path'); };
 };
 const fail = () => {
-  const t = line('noheart'); kate(t, 'shout'); speak([{ t, lang: 'pt', mood: 'shout' }]);
+  const t = line('noheart'); kate(t, 'shout', gest('noheart')); speak([{ t, lang: 'pt', mood: 'shout' }]);
   const i = L.i;
   $('ex').innerHTML = `<div class="done"><h2>Sem vidas</h2><p class="muted">Erros fazem parte. Ficar parado, não.</p><div class="row" style="justify-content:center"><button class="btn hot" id="again">Tentar de novo</button><button class="btn alt" id="back">Trilha</button></div></div>`;
   $('again').onclick = () => startLesson(i);

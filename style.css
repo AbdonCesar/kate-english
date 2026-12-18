@@ -30,7 +30,7 @@ button{cursor:pointer}
 .mascot.talk .jaw{animation:jaw .18s infinite alternate}
 @keyframes jaw{to{transform:translateY(4px) scaleY(1.4)}}
 .mascot .pupils{transition:transform .12s}
-.mascot .lid{transform-box:fill-box;transform-origin:center;transform:scaleY(0);transition:transform .08s}
+.mascot .lid{transform-box:fill-box;transform-origin:center top;transform:scaleY(0);transition:transform .08s}
 .mascot.blink .lid,.mascot.sleep .lid{transform:scaleY(1)}
 .mascot.wink .lid-r{transform:scaleY(1)}
 .mascot .brow{opacity:0;transition:opacity .15s}
@@ -176,3 +176,30 @@ html{scroll-padding-bottom:96px}
 .mascot.custom.idle-bob .cimg{animation:bob 1s 2}
 @keyframes sway{50%{transform:rotate(2deg)}}
 @keyframes talkpulse{to{transform:scale(1.03) translateY(-2px)}}
+
+/* gestos da Kate */
+.mascot{position:relative}
+.mascot .tongue,.mascot .bite,.mascot .kheart,.mascot .g-finger,.mascot .g-palm,.mascot .g-kiss{display:none}
+.mascot .lips{transform-origin:70px 72px;transition:transform .2s}
+.mascot.finger .g-finger{display:inline;transform-origin:82px 89px;animation:fing .25s 5 alternate}
+.mascot.finger .wr{display:none}.mascot.finger .brow{opacity:1}.mascot.finger .head{transform:rotate(-5deg)}
+.mascot.tongue .tongue{display:inline;transform-origin:70px 73px;animation:tong .3s 6 alternate}
+.mascot.tongue .lid-l{transform:scaleY(1)}.mascot.tongue .head{animation:nuzzle .3s 6 alternate}
+.mascot.bite .bite{display:inline}.mascot.bite .blush{opacity:.9}.mascot.bite .head{transform:rotate(7deg)}
+.mascot.bite .lid{transform:scaleY(.45)}.mascot.bite .pupils{transform:translateY(-2px)!important}
+.mascot.kiss .g-kiss{display:inline}.mascot.kiss .wl{display:none}.mascot.kiss .lips{transform:scale(.72)}
+.mascot.kiss .kheart{display:inline;transform-box:fill-box;transform-origin:center;animation:kh 1.3s ease-out 2}
+.mascot.kiss .lid-r{transform:scaleY(1)}.mascot.kiss .blush{opacity:.8}
+.mascot.facepalm .g-palm{display:inline}.mascot.facepalm .wl{display:none}.mascot.facepalm .head{transform:rotate(-10deg) translateY(2px)}.mascot.facepalm .brow{opacity:1}
+.mascot.shimmy .body{animation:shim .12s 14 alternate}.mascot.shimmy .head{animation:nuzzle .24s 7 alternate}.mascot.shimmy .wl{transform:rotate(25deg)}.mascot.shimmy .wr{transform:rotate(-25deg)}
+@keyframes fing{to{transform:rotate(-6deg) translateY(-2px)}}
+@keyframes tong{to{transform:scaleY(1.25)}}
+@keyframes kh{0%{transform:translate(0,0) scale(.4);opacity:1}100%{transform:translate(22px,-34px) scale(1.6);opacity:0}}
+@keyframes shim{from{transform:skewX(-4deg) translateX(-2px)}to{transform:skewX(4deg) translateX(2px)}}
+/* balão de gesto (usado com a imagem personalizada) */
+.gpop{position:absolute;right:-10px;top:-8px;font-size:56px;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35));line-height:1;pointer-events:none;opacity:0;transform:scale(.3)}
+.gpop.on{animation:gp 1.8s ease-out}
+@keyframes gp{15%{opacity:1;transform:scale(1.2) rotate(-8deg)}30%{transform:scale(1) rotate(6deg)}80%{opacity:1}100%{opacity:0;transform:scale(1) translateY(-10px)}}
+.mascot .shut{display:none}
+.mascot.blink .shut,.mascot.sleep .shut{display:inline}
+.mascot.wink .shut-r,.mascot.flirt .shut-r,.mascot.kiss .shut-r,.mascot.tongue .shut-l{display:inline}
