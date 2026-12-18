@@ -84,6 +84,8 @@
     <h2>Ajustes</h2>
     <label for="mouth">Boca da Kate</label>
     <select id="mouth"><option value="dirty">Boca suja: palavrão liberado</option><option value="clean">Boca limpa: só sarcasmo</option></select>
+    <label for="engine">Motor de voz</label>
+    <select id="engine"><option value="online">Voz online (recomendado, precisa de internet)</option><option value="device">Voz do aparelho</option></select>
     <label for="rate">Velocidade do inglês</label>
     <select id="rate"><option value="0.8">Devagar</option><option value="0.95" selected>Normal</option><option value="1.1">Rápida</option></select>
     <label for="ptv">Voz em português</label>
@@ -93,7 +95,7 @@
     <div class="row" style="margin-top:10px"><button class="btn alt" id="vtest">Testar vozes</button></div>
     <div class="card">
       <b>Teste de som</b>
-      <p class="muted">Toque no Bip primeiro. Se não ouvir o Bip, o problema é o volume de mídia do celular, não o app.</p>
+      <p class="muted">Toque no Bip primeiro. O botão 2 testa só a voz do aparelho; o 3 usa o motor escolhido acima. Se não ouvir o Bip, o problema é o volume de mídia do celular, não o app.</p>
       <div class="row"><button class="btn alt" id="beep">1. Bip</button><button class="btn alt" id="plain">2. Fala simples</button><button class="btn alt" id="vtest2">3. Voz da Kate</button></div>
       <ul id="sndinfo" style="padding-left:18px;margin:10px 0 0"></ul>
       <p class="muted">Se o Bip toca e a fala não: Configurações do Android → Gerenciamento geral → Saída de conversão de texto em voz → escolha <b>Google Speech Services</b> e baixe a voz em português.</p>

@@ -9,7 +9,7 @@ const SPK = '<svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM16 9a4 4 0 0
 
 /* ---------------- progresso ---------------- */
 const dayStr = d => d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
-let st = { xp: 0, streak: 0, last: '', stars: {}, mouth: 'dirty', rate: '0.95', ptv: '', env: '', key: '' };
+let st = { xp: 0, streak: 0, last: '', stars: {}, mouth: 'dirty', engine: 'online', rate: '0.95', ptv: '', env: '', key: '' };
 try { st = Object.assign(st, JSON.parse(localStorage.getItem('kate-st') || '{}')); } catch (e) {}
 const save = () => { try { localStorage.setItem('kate-st', JSON.stringify(st)); } catch (e) {} };
 const showStats = () => { $('xp').textContent = st.xp; $('streak').textContent = st.streak; };
@@ -51,10 +51,46 @@ const MOOD = { shout: { pitch: 1.7, rate: 1.3 }, irony: { pitch: 0.8, rate: 0.9 
 const SND = { log: [], started: false };
 const slog = m => { SND.log.unshift(new Date().toLocaleTimeString() + ' ' + m); SND.log = SND.log.slice(0, 10); if (!$('v-set').hidden) renderSnd(); };
 const keep = []; // segura as falas na memória (bug do Chrome que corta a fala)
+/* Voz online: áudio do Google Tradutor tocado como arquivo (<audio>), igual ao bip.
+   Não depende do motor de voz do Android. Emoção: velocidade + tom (preservesPitch=false). */
+const player = new Audio();
+const OMOOD = { shout: { r: 1.3, keep: false }, irony: { r: 0.9, keep: false }, happy: { r: 1.12, keep: false }, normal: { r: 1, keep: true } };
+const chunks = t => { const out = []; let cur = ''; for (const w of t.split(' ')) { if ((cur + ' ' + w).length > 180) { out.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w; } if (cur) out.push(cur); return out; };
+const ttsUrl = (t, lang) => 'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=' + (lang === 'en' ? 'en' : 'pt-BR') + '&q=' + encodeURIComponent(t);
+let onlineId = 0;
+const onlineSpeak = (list, id, done, fallback) => {
+  const q = []; list.forEach(p => chunks(p.t).forEach(c => q.push({ c, p })));
+  let i = 0;
+  const next = () => {
+    if (id !== onlineId) return;
+    if (i >= q.length) { $('mascot').classList.remove('talk'); return done(); }
+    const { c, p } = q[i++], m = OMOOD[p.mood || 'normal'];
+    player.src = ttsUrl(c, p.lang);
+    const rate = m.r * (p.lang === 'en' ? +st.rate / 0.95 : 1) * (p.slow ? 0.75 : 1);
+    player.preservesPitch = player.mozPreservesPitch = player.webkitPreservesPitch = m.keep || !!p.slow;
+    player.onended = next;
+    player.onerror = () => { slog('Voz online falhou (sem internet?). Tentando a voz do aparelho.'); onlineId++; fallback(); };
+    player.play().then(() => { player.playbackRate = rate; $('mascot').classList.add('talk'); if (i === 1) slog('Voz online tocando (' + p.lang + ')'); })
+      .catch(e => { slog('Voz online bloqueada: ' + e.name); if (e.name === 'NotAllowedError') { $('mascot').classList.remove('talk'); done(); } else { onlineId++; fallback(); } });
+  };
+  next();
+};
+// destrava o player no primeiro toque (regra de autoplay do Chrome)
+addEventListener('pointerdown', () => { if (!player.src) { player.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA='; player.play().catch(() => {}); } }, { once: true, capture: true });
+
 let speakId = 0;
 const speak = (parts) => new Promise(res => {
   const list = parts.filter(p => p && p.t);
-  if (!WS || !list.length) { if (!WS) slog('Este navegador não tem voz.'); return res(); }
+  if (!list.length) return res();
+  if (st.engine !== 'device') {
+    const oid = ++onlineId; if (WS) WS.cancel(); player.pause();
+    return onlineSpeak(list, oid, res, () => deviceSpeak(list, res));
+  }
+  deviceSpeak(list, res);
+});
+const deviceSpeak = (list, res) => {
+  player.pause(); onlineId++;
+  if (!WS) { slog('Este navegador não tem voz.'); return res(); }
   const id = ++speakId;
   const go = () => {
     keep.length = 0;
@@ -74,7 +110,7 @@ const speak = (parts) => new Promise(res => {
   };
   // se já estiver falando, cancela e espera um pouco; senão fala na hora (mantém o toque do usuário)
   if (WS.speaking || WS.pending) { WS.cancel(); setTimeout(go, 150); } else go();
-});
+};
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
 /* ---------------- mascote ---------------- */
@@ -96,7 +132,7 @@ let rec = null;
 const listen = (onPartial) => new Promise((res, rej) => {
   if (!SR) return rej('sem-microfone');
   if (rec) { try { rec.stop(); } catch (e) {} return; }
-  if (WS) WS.cancel();
+  if (WS) WS.cancel(); player.pause(); onlineId++;
   rec = new SR(); rec.lang = 'en-US'; rec.interimResults = true; rec.maxAlternatives = 3; rec.continuous = false;
   let best = [], done = false;
   rec.onresult = e => {
@@ -346,7 +382,8 @@ $('cmic').onclick = () => {
 };
 
 /* ---------------- ajustes ---------------- */
-$('mouth').value = st.mouth; $('rate').value = st.rate; $('key').value = st.key;
+$('mouth').value = st.mouth; $('engine').value = st.engine;
+$('engine').onchange = e => { st.engine = e.target.value; save(); }; $('rate').value = st.rate; $('key').value = st.key;
 $('mouth').onchange = e => { st.mouth = e.target.value; save(); };
 $('rate').onchange = e => { st.rate = e.target.value; save(); };
 $('ptv').onchange = e => { st.ptv = e.target.value; save(); };
@@ -374,6 +411,7 @@ const renderSnd = () => {
   const info = [
     ['Voz no navegador', WS ? 'sim' : 'NÃO (use o Chrome)'],
     ['Vozes instaladas', voices.length + ' (português: ' + pt + ', inglês: ' + en + ')'],
+    ['Motor de voz', st.engine === 'device' ? 'aparelho' : 'online (Google)'],
     ['Microfone', SR ? 'sim' : 'NÃO (use o Chrome)'],
     ['Aberto como', matchMedia('(display-mode: standalone)').matches ? 'app instalado' : 'página do navegador'],
     ['Navegador', (navigator.userAgent.match(/(SamsungBrowser|Chrome|Firefox|Safari)\/[\d.]+/) || ['?'])[0]]
