@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a45f5">
+<title>Kate English Coach</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Kate English</h1>
+  <span class="pill" title="Dias seguidos"><svg viewBox="0 0 24 24"><path d="M12 2c2 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-5 3-7 1 2 2 3 3 3 0-3-1-5 0-7z"/></svg><span id="streak">0</span></span>
+  <span class="pill" title="XP"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span id="xp">0</span></span>
+</header>
+
+<section class="hero">
+  <button class="mascot" id="mascot" aria-label="Kate, a gambá. Toque nela.">
+    <svg viewBox="0 0 120 130" aria-hidden="true">
+      <path class="tail" d="M92 104c22-4 30-24 18-36-6-6-14-2-12 4 1 4 6 4 6 0" stroke="#f4a7b4" stroke-width="7"/>
+      <g class="body">
+        <ellipse cx="60" cy="108" rx="34" ry="20" fill="#9aa0b5" stroke="none"/>
+        <ellipse cx="60" cy="112" rx="18" ry="12" fill="#e9ebf3" stroke="none"/>
+        <circle cx="30" cy="24" r="14" fill="#2b2d3a" stroke="none"/>
+        <circle cx="90" cy="24" r="14" fill="#2b2d3a" stroke="none"/>
+        <circle cx="30" cy="25" r="7" fill="#f4a7b4" stroke="none"/>
+        <circle cx="90" cy="25" r="7" fill="#f4a7b4" stroke="none"/>
+        <ellipse cx="60" cy="56" rx="40" ry="38" fill="#9aa0b5" stroke="none"/>
+        <path d="M60 24c-20 0-30 18-30 34 0 16 12 30 30 30s30-14 30-30c0-16-10-34-30-34z" fill="#f6f6fa" stroke="none"/>
+        <circle class="cheek" cx="36" cy="66" r="6" fill="#f4a7b4" opacity=".55" stroke="none"/>
+        <circle class="cheek" cx="84" cy="66" r="6" fill="#f4a7b4" opacity=".55" stroke="none"/>
+        <ellipse cx="45" cy="52" rx="8" ry="9" fill="#2b2d3a" stroke="none"/>
+        <ellipse cx="75" cy="52" rx="8" ry="9" fill="#2b2d3a" stroke="none"/>
+        <g class="pupil"><circle cx="47" cy="49" r="3" fill="#fff" stroke="none"/><circle cx="77" cy="49" r="3" fill="#fff" stroke="none"/></g>
+        <path class="brow bl" d="M35 40l16 3" stroke="#2b2d3a" stroke-width="4"/>
+        <path class="brow br" d="M69 43l16-3" stroke="#2b2d3a" stroke-width="4"/>
+        <ellipse cx="60" cy="66" rx="7" ry="5" fill="#ff8fa3" stroke="none"/>
+        <path d="M40 70l-14-2M40 74l-14 3M80 70l14-2M80 74l14 3" stroke="#b9bccb" stroke-width="1.5"/>
+        <path d="M54 76q6 4 12 0" stroke="#2b2d3a" stroke-width="2.5"/>
+        <ellipse class="mo" cx="60" cy="78" rx="7" ry="6" fill="#7a1f2a" stroke="none"/>
+      </g>
+    </svg>
+  </button>
+  <div class="say">
+    <div class="who">Kate · gambá sem paciência</div>
+    <div class="react" id="react">Carregando...</div>
+  </div>
+</section>
+
+<main>
+  <!-- TRILHA -->
+  <section id="v-path"></section>
+
+  <!-- LIÇÃO -->
+  <section id="v-lesson" hidden>
+    <div class="bar">
+      <button class="x" id="quit" aria-label="Sair da lição"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="prog"><i id="progbar" style="width:0"></i></div>
+      <span class="hearts"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11z"/></svg><span id="hearts">5</span></span>
+    </div>
+    <div id="ex"></div>
+  </section>
+
+  <!-- CONVERSA COM IA -->
+  <section id="v-chat" hidden>
+    <h2>Conversa livre</h2>
+    <p class="muted" id="chatinfo">A Kate conversa com você num cenário real, corrige cada frase e grita quando você erra.</p>
+    <select id="scene" aria-label="Cenário"></select>
+    <div class="log" id="log"></div>
+    <div class="compose">
+      <button class="mic" id="cmic" aria-label="Falar"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+      <textarea id="cmsg" rows="1" placeholder="Responda em inglês..."></textarea>
+      <button class="btn" id="csend" aria-label="Enviar" style="min-height:56px">Enviar</button>
+    </div>
+  </section>
+
+  <!-- AJUSTES -->
+  <section id="v-set" hidden>
+    <h2>Ajustes</h2>
+    <label for="mouth">Boca da Kate</label>
+    <select id="mouth"><option value="dirty">Boca suja: palavrão liberado</option><option value="clean">Boca limpa: só sarcasmo</option></select>
+    <label for="rate">Velocidade do inglês</label>
+    <select id="rate"><option value="0.8">Devagar</option><option value="0.95" selected>Normal</option><option value="1.1">Rápida</option></select>
+    <label for="ptv">Voz em português</label>
+    <select id="ptv"></select>
+    <label for="env">Voz em inglês</label>
+    <select id="env"></select>
+    <div class="row" style="margin-top:10px"><button class="btn alt" id="vtest">Testar vozes</button></div>
+    <label for="key">Chave da API da Anthropic (para a Conversa livre)</label>
+    <input type="password" id="key" placeholder="sk-ant-..." autocomplete="off">
+    <p class="muted">Fica salva só neste celular. Crie em console.anthropic.com → API Keys. Cada conversa custa centavos.</p>
+    <div class="row"><button class="btn" id="keysave">Salvar chave</button><button class="btn alt" id="keytest">Testar chave</button></div>
+    <p class="muted" id="keymsg"></p>
+    <div class="card">
+      <b>Instalar no celular</b>
+      <p class="muted">No Chrome: menu ⋮ → <b>Adicionar à tela inicial</b> (ou "Instalar app").</p>
+      <button class="btn alt" id="install" hidden>Instalar agora</button>
+    </div>
+    <div class="row" style="margin-top:16px"><button class="btn alt" id="reset">Zerar progresso</button></div>
+  </section>
+</main>
+
+<nav>
+  <button data-v="path" aria-current="true"><svg viewBox="0 0 24 24"><path d="M4 19h4v-6h8v-6h4M4 19V5"/></svg>Trilha</button>
+  <button data-v="chat"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg>Conversa</button>
+  <button data-v="set"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Ajustes</button>
+</nav>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
