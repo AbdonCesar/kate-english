@@ -69,10 +69,14 @@ const onlineSpeak = (list, id, done, fallback) => {
     player.src = f || ttsUrl(c, p.lang);
     const rate = m.r * (p.lang === 'en' ? +st.rate / 0.95 : 1) * (p.slow ? 0.75 : 1);
     player.preservesPitch = player.mozPreservesPitch = player.webkitPreservesPitch = m.keep || !!p.slow;
+    player.defaultPlaybackRate = player.playbackRate = rate; // definir antes de tocar (trocar o src reseta a velocidade)
     player.onended = next;
-    player.onerror = () => { slog((f ? 'Áudio offline falhou.' : 'Voz online falhou (sem internet?).') + ' Tentando a voz do aparelho.'); onlineId++; fallback(); };
-    player.play().then(() => { player.playbackRate = rate; $('mascot').classList.add('talk'); if (i === 1) slog((f ? 'Voz offline' : 'Voz online') + ' tocando (' + p.lang + ')'); })
-      .catch(e => { slog('Voz online bloqueada: ' + e.name); if (e.name === 'NotAllowedError') { $('mascot').classList.remove('talk'); done(); } else { onlineId++; fallback(); } });
+    player.onerror = () => { if (id !== onlineId) return; slog((f ? 'Áudio offline falhou.' : 'Voz online falhou (sem internet?).') + ' Tentando a voz do aparelho.'); onlineId++; fallback(); };
+    player.play().then(() => { if (id !== onlineId) return; player.playbackRate = rate; $('mascot').classList.add('talk'); if (i === 1) slog((f ? 'Voz offline' : 'Voz online') + ' tocando (' + p.lang + ')'); })
+      .catch(e => {
+        // AbortError = este áudio foi interrompido por outro (ex.: tocou Ouvir de novo). Não é falha.
+        if (id !== onlineId || e.name === 'AbortError') return;
+        slog('Áudio bloqueado: ' + e.name); if (e.name === 'NotAllowedError') { $('mascot').classList.remove('talk'); done(); } else { onlineId++; fallback(); } });
   };
   next();
 };
