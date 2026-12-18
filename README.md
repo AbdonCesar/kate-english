@@ -34,4 +34,4 @@ Toque = provoca · dois toques = dança · segurar = cafuné · arrastar = ela s
 Em Ajustes, "Usar minha imagem" troca a mascote por uma imagem do seu celular. Fica salva só no aparelho (localStorage) e nunca é enviada ao repositório.
 
 ## Poses da Kate
-`kate/*.webp`: personagem original gerada no Canva (base, piscada, língua, mordida, lambida, apontando), ampliada 4x com Real-ESRGAN anime. Gestos sem pose própria (dedo do meio, facepalm, careta, beijo) usam a pose mais próxima + adesivo animado.
+`kate/*.webp`: personagem original gerada no Canva (base, piscada, língua, mordida, lambida, apontando), ampliada 4x com Real-ESRGAN anime; careta, beijo, facepalm, grito, comemoração e cara de safada gerados no Figma. O dedo do meio (barrado pelo filtro do Canva) usa a pose de grito + adesivo.

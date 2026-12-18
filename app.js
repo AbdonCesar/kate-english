@@ -123,8 +123,8 @@ const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', '
 const EMO = { finger: '🖕', tongue: '😛', bite: '🫦', kiss: '😘', facepalm: '🤦‍♀️', shimmy: '💃', dance: '💃', angry: '😡', flirt: '😏', cafune: '🥰', annoyed: '😤', cool: '😎', roll: '🙄', point: '👉', lick: '👅', grimace: '🤪', naughty: '😏', wink: '😉' };
 // gestos por situação; o dedo do meio some no modo boca limpa
 const GEST = { wrong: ['finger', 'point', 'tongue', 'grimace', 'facepalm', 'point'], right: ['bite', 'lick', 'kiss', 'naughty', 'wink', 'shimmy'], combo: ['shimmy', 'kiss', 'lick', 'naughty'], noheart: ['finger', 'facepalm', 'point'], poke: ['tongue', 'grimace', 'naughty', 'wink', 'bite', 'lick'], swipe: ['lick', 'naughty', 'bite', 'kiss', 'wink'], drag: ['finger', 'point', 'annoyed'], quit: ['tongue', 'finger', 'kiss', 'grimace'], cafune: ['bite', 'naughty', 'lick'], idle: ['wink', 'lick', 'naughty'] };
-const POSE = { wink: 'wink', flirt: 'wink', kiss: 'wink', cool: 'wink', naughty: 'bite', bite: 'bite', cafune: 'bite', lick: 'lick', tongue: 'tongue', grimace: 'tongue', point: 'point', angry: 'point', annoyed: 'point', finger: 'point', facepalm: 'point' };
-const STICK = { finger: '🖕', facepalm: '🤦‍♀️', grimace: '🤪', kiss: '😘', shimmy: '💃', dance: '💃', angry: '💢', naughty: '😏', happy: '✨', roll: '🙄', cafune: '🥰' };
+const POSE = { wink: 'wink', flirt: 'wink', cool: 'naughty', kiss: 'kiss', naughty: 'naughty', roll: 'naughty', bite: 'bite', cafune: 'bite', lick: 'lick', tongue: 'tongue', grimace: 'grimace', point: 'point', angry: 'shout', annoyed: 'shout', finger: 'shout', facepalm: 'facepalm', happy: 'party', dance: 'party', shimmy: 'party' };
+const STICK = { finger: '🖕', angry: '💢', cafune: '🥰', roll: '🙄' };
 Object.values(POSE).concat('base').forEach(p => { const i = new Image(); i.src = 'kate/' + p + '.webp'; });
 const gest = k => { let a = GEST[k] || []; if (st.mouth === 'clean') a = a.filter(x => x !== 'finger'); return a.length ? rnd(a) : null; };
 const M = $('mascot');
