@@ -34,40 +34,46 @@ const loadVoices = () => {
   if (!WS) return; voices = WS.getVoices();
   const fill = (sel, pref, cur) => {
     const vs = voices.filter(v => v.lang.replace('_', '-').toLowerCase().startsWith(pref));
-    sel.innerHTML = vs.length ? vs.map(v => `<option value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('') : '<option value="">Voz padrão do aparelho</option>';
+    sel.innerHTML = '<option value="">Padrão do aparelho (recomendado)</option>' + vs.map(v => `<option value="${esc(v.name)}">${esc(v.name)} (${esc(v.lang)})</option>`).join('');
     if (cur && vs.some(v => v.name === cur)) sel.value = cur;
   };
   fill($('ptv'), 'pt', st.ptv); fill($('env'), 'en', st.env);
 };
 if (WS) { loadVoices(); WS.onvoiceschanged = loadVoices; }
+// Por padrão NÃO força uma voz específica: só o idioma. No Android, forçar uma voz
+// que o motor de voz não tem carregada deixa a fala muda.
 const pickVoice = lang => {
   const want = lang === 'pt' ? st.ptv : st.env;
-  return voices.find(v => v.name === want)
-    || voices.find(v => v.lang.replace('_', '-') === (lang === 'pt' ? 'pt-BR' : 'en-US') && /google/i.test(v.name))
-    || voices.find(v => v.lang.replace('_', '-') === (lang === 'pt' ? 'pt-BR' : 'en-US'))
-    || voices.find(v => v.lang.toLowerCase().startsWith(lang));
+  return want ? voices.find(v => v.name === want) : null;
 };
 // emoção = tom + velocidade. A voz do celular não grita de verdade; isto é o mais perto que dá.
 const MOOD = { shout: { pitch: 1.7, rate: 1.3 }, irony: { pitch: 0.8, rate: 0.9 }, happy: { pitch: 1.3, rate: 1.05 }, normal: { pitch: 1, rate: 1 } };
+const SND = { log: [], started: false };
+const slog = m => { SND.log.unshift(new Date().toLocaleTimeString() + ' ' + m); SND.log = SND.log.slice(0, 10); if (!$('v-set').hidden) renderSnd(); };
+const keep = []; // segura as falas na memória (bug do Chrome que corta a fala)
 let speakId = 0;
 const speak = (parts) => new Promise(res => {
-  if (!WS) return res();
-  const id = ++speakId; WS.cancel();
   const list = parts.filter(p => p && p.t);
-  if (!list.length) return res();
-  setTimeout(() => {
+  if (!WS || !list.length) { if (!WS) slog('Este navegador não tem voz.'); return res(); }
+  const id = ++speakId;
+  const go = () => {
+    keep.length = 0;
     list.forEach((p, i) => {
       const u = new SpeechSynthesisUtterance(p.mood === 'shout' ? p.t.toLowerCase() : p.t);
       u.lang = p.lang === 'en' ? 'en-US' : 'pt-BR';
       const v = pickVoice(p.lang); if (v) u.voice = v;
       const m = MOOD[p.mood || 'normal'];
       u.pitch = m.pitch; u.rate = (p.lang === 'en' ? +st.rate : 1) * m.rate * (p.slow ? 0.75 : 1); u.volume = 1;
-      u.onstart = () => { if (id === speakId) $('mascot').classList.add('talk'); };
-      if (i === list.length - 1) u.onend = u.onerror = () => { if (id === speakId) $('mascot').classList.remove('talk'); res(); };
-      WS.speak(u);
+      u.onstart = () => { SND.started = true; if (i === 0) slog('Falando: ' + u.lang); if (id === speakId) $('mascot').classList.add('talk'); };
+      u.onerror = e => { slog('Erro da voz: ' + (e.error || '?') + ' (' + u.lang + ')'); if (i === list.length - 1) { $('mascot').classList.remove('talk'); res(); } };
+      if (i === list.length - 1) u.onend = () => { if (id === speakId) $('mascot').classList.remove('talk'); res(); };
+      keep.push(u); WS.speak(u);
     });
     WS.resume();
-  }, 80);
+    setTimeout(() => { if (id === speakId && !WS.speaking && !SND.started) { slog('A voz não começou.'); kate('Não saiu som? Vai em Ajustes, Teste de som.', 'irony'); } }, 3000);
+  };
+  // se já estiver falando, cancela e espera um pouco; senão fala na hora (mantém o toque do usuário)
+  if (WS.speaking || WS.pending) { WS.cancel(); setTimeout(go, 150); } else go();
 });
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
@@ -345,6 +351,7 @@ $('mouth').onchange = e => { st.mouth = e.target.value; save(); };
 $('rate').onchange = e => { st.rate = e.target.value; save(); };
 $('ptv').onchange = e => { st.ptv = e.target.value; save(); };
 $('env').onchange = e => { st.env = e.target.value; save(); };
+$('vtest2').onclick = () => $('vtest').click();
 $('vtest').onclick = () => { const t = 'ERROU, PORRA! O CERTO É:'; kate(t, 'shout'); speak([{ t, lang: 'pt', mood: 'shout' }, { t: 'Nice to meet you.', lang: 'en' }, { t: 'Agora sim. Quase nativo.', lang: 'pt', mood: 'irony' }]); };
 $('keysave').onclick = () => { st.key = $('key').value.trim(); save(); $('keymsg').textContent = st.key ? 'Chave salva neste celular.' : 'Chave apagada.'; };
 $('keytest').onclick = async () => {
@@ -359,6 +366,34 @@ $('reset').onclick = () => {
 let installEvt = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; $('install').hidden = false; });
 $('install').onclick = async () => { if (!installEvt) return; installEvt.prompt(); await installEvt.userChoice; installEvt = null; $('install').hidden = true; };
+
+/* ---------------- teste de som ---------------- */
+const renderSnd = () => {
+  const pt = voices.filter(v => v.lang.toLowerCase().replace('_', '-').startsWith('pt')).length;
+  const en = voices.filter(v => v.lang.toLowerCase().startsWith('en')).length;
+  const info = [
+    ['Voz no navegador', WS ? 'sim' : 'NÃO (use o Chrome)'],
+    ['Vozes instaladas', voices.length + ' (português: ' + pt + ', inglês: ' + en + ')'],
+    ['Microfone', SR ? 'sim' : 'NÃO (use o Chrome)'],
+    ['Aberto como', matchMedia('(display-mode: standalone)').matches ? 'app instalado' : 'página do navegador'],
+    ['Navegador', (navigator.userAgent.match(/(SamsungBrowser|Chrome|Firefox|Safari)\/[\d.]+/) || ['?'])[0]]
+  ];
+  $('sndinfo').innerHTML = info.map(([k, v]) => `<li><b>${esc(k)}:</b> ${esc(v)}</li>`).join('') + SND.log.map(l => `<li class="muted">${esc(l)}</li>`).join('');
+};
+$('beep').onclick = () => {
+  try {
+    const A = new (window.AudioContext || window.webkitAudioContext)(), o = A.createOscillator(), g = A.createGain();
+    o.frequency.value = 660; g.gain.value = .3; o.connect(g); g.connect(A.destination); o.start(); o.stop(A.currentTime + .6);
+    slog('Bip tocado. Se não ouviu, é volume de mídia do celular.');
+  } catch (e) { slog('Bip falhou: ' + e.message); }
+};
+$('plain').onclick = () => {
+  if (!WS) return slog('Sem voz neste navegador.');
+  WS.cancel(); const u = new SpeechSynthesisUtterance('Teste de voz. Um, dois, três.'); u.lang = 'pt-BR';
+  u.onstart = () => slog('Fala simples começou.'); u.onerror = e => slog('Fala simples erro: ' + e.error);
+  u.onend = () => slog('Fala simples terminou.'); keep.length = 0; keep.push(u); WS.speak(u); slog('Fala simples enviada.');
+};
+document.querySelector('nav [data-v="set"]').addEventListener('click', () => { loadVoices(); renderSnd(); });
 
 /* ---------------- início ---------------- */
 showStats(); renderPath(); startChat(); kate(line('hello'), 'irony');

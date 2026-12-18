@@ -91,6 +91,13 @@
     <label for="env">Voz em inglês</label>
     <select id="env"></select>
     <div class="row" style="margin-top:10px"><button class="btn alt" id="vtest">Testar vozes</button></div>
+    <div class="card">
+      <b>Teste de som</b>
+      <p class="muted">Toque no Bip primeiro. Se não ouvir o Bip, o problema é o volume de mídia do celular, não o app.</p>
+      <div class="row"><button class="btn alt" id="beep">1. Bip</button><button class="btn alt" id="plain">2. Fala simples</button><button class="btn alt" id="vtest2">3. Voz da Kate</button></div>
+      <ul id="sndinfo" style="padding-left:18px;margin:10px 0 0"></ul>
+      <p class="muted">Se o Bip toca e a fala não: Configurações do Android → Gerenciamento geral → Saída de conversão de texto em voz → escolha <b>Google Speech Services</b> e baixe a voz em português.</p>
+    </div>
     <label for="key">Chave da API da Anthropic (para a Conversa livre)</label>
     <input type="password" id="key" placeholder="sk-ant-..." autocomplete="off">
     <p class="muted">Fica salva só neste celular. Crie em console.anthropic.com → API Keys. Cada conversa custa centavos.</p>
