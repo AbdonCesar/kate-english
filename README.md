@@ -1,6 +1,6 @@
 # Kate English Coach
 
-App instalável (PWA) para brasileiros aprenderem a falar inglês com a Kate, uma diva metida de desenho sem paciência.
+App instalável (PWA) para brasileiros aprenderem a falar inglês com a Kate, uma pin-up metida de desenho sem paciência.
 
 - Trilha do básico (A1) ao avançado (B2): 16 lições, com repetir em voz alta, ouvir, escolher e traduzir.
 - A Kate fala em português do Brasil, grita quando você erra e é irônica quando você acerta.

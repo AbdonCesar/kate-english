@@ -152,7 +152,7 @@ const COURSE = [
   ]}
 ];
 
-// Falas da Kate, a diva dos anos 30. [texto, boca suja?]. Gritos em MAIÚSCULAS (tela) com voz alterada.
+// Falas da Kate, a pin-up dos anos 30. [texto, boca suja?]. Gritos em MAIÚSCULAS (tela) com voz alterada.
 const LINES = {
   wrong: [
     ['PUTA MERDA! EU TE EXPLIQUEI ISSO AGORINHA!', 1],
@@ -273,6 +273,16 @@ const LINES = {
     ['Assim você me desarruma o cabelo!'],
     ['Que intimidade é essa? A gente nem passou do básico.'],
     ['Porra, de novo? Vai cutucar o seu chefe.', 1],
+  ],
+  swipe: [
+    ['Hmm, passando a mão assim? Atrevido.'],
+    ['Ui. Faz de novo. Mentira, vai estudar.'],
+    ['Essa mão tá muito solta pra quem erra tanto.'],
+    ['Deslizou bonito. Agora desliza no inglês.'],
+    ['Que dedo safado. Usa ele pra apertar o microfone.'],
+    ['Assim eu mordo o lábio. Olha aí, mordi.'],
+    ['Cuidado, que eu gosto. E aí você não estuda.'],
+    ['Para, que eu fico vermelha. Mais vermelha.'],
   ],
   cafune: [
     ['Ai, cafuné. Continua. Mas não conta pra ninguém.'],

@@ -21,12 +21,12 @@ button{cursor:pointer}
 .mascot svg{width:100%;height:100%;overflow:visible}
 .mascot .body{transform-origin:70px 140px;transition:transform .25s}
 .mascot .head{transform-origin:70px 80px;transition:transform .3s}
-.mascot .tail{transform-origin:92px 112px;animation:wag 3s ease-in-out infinite}
+.mascot .tail{transform-origin:70px 102px;animation:wag 3s ease-in-out infinite}
 @keyframes wag{50%{transform:rotate(6deg)}}
-.mascot .wl{transform-origin:58px 89px;transition:transform .2s}
-.mascot .wr{transform-origin:82px 89px;transition:transform .2s}
-.mascot .crest{transform-origin:65px 38px;transition:transform .2s}
-.mascot .jaw{transform-origin:70px 72px}
+.mascot .wl{transform-origin:59px 87px;transition:transform .2s}
+.mascot .wr{transform-origin:81px 87px;transition:transform .2s}
+.mascot .crest{transform-origin:70px 20px;transition:transform .2s}
+.mascot .jaw{transform-origin:70px 74px}
 .mascot.talk .jaw{animation:jaw .18s infinite alternate}
 @keyframes jaw{to{transform:translateY(4px) scaleY(1.4)}}
 .mascot .pupils{transition:transform .12s}
@@ -179,7 +179,7 @@ html{scroll-padding-bottom:96px}
 
 /* gestos da Kate */
 .mascot{position:relative}
-.mascot .tongue,.mascot .bite,.mascot .kheart,.mascot .g-finger,.mascot .g-palm,.mascot .g-kiss{display:none}
+.mascot .tongue,.mascot .bite,.mascot .kheart,.mascot .g-finger,.mascot .g-palm,.mascot .g-kiss,.mascot .g-point,.mascot .smirk,.mascot .licker{display:none}
 .mascot .lips{transform-origin:70px 72px;transition:transform .2s}
 .mascot.finger .g-finger{display:inline;transform-origin:82px 89px;animation:fing .25s 5 alternate}
 .mascot.finger .wr{display:none}.mascot.finger .brow{opacity:1}.mascot.finger .head{transform:rotate(-5deg)}
@@ -203,3 +203,20 @@ html{scroll-padding-bottom:96px}
 .mascot .shut{display:none}
 .mascot.blink .shut,.mascot.sleep .shut{display:inline}
 .mascot.wink .shut-r,.mascot.flirt .shut-r,.mascot.kiss .shut-r,.mascot.tongue .shut-l{display:inline}
+
+/* gestos novos da pin-up */
+.mascot .pl,.mascot .pr{transition:transform .15s}
+.mascot .arch-r{transform-box:fill-box;transform-origin:center;transition:transform .2s}
+.mascot.wink .shut-r{display:inline}
+.mascot.point .g-point{display:inline;transform-origin:81px 87px;animation:pnt .22s 6 alternate}
+.mascot.point .wr{display:none}.mascot.point .brow{opacity:1}.mascot.point .head{transform:rotate(-4deg)}
+.mascot.lick .licker{display:inline;animation:lk .5s 3 ease-in-out alternate}
+.mascot.lick .lid{transform:scaleY(.4)}.mascot.lick .arch-r{transform:translateY(-3px) rotate(-8deg)}.mascot.lick .blush{opacity:.8}.mascot.lick .head{transform:rotate(6deg)}
+.mascot.grimace .tongue{display:inline}.mascot.grimace .pl{transform:translateX(3px)}.mascot.grimace .pr{transform:translateX(-3px)}
+.mascot.grimace .head{animation:shake .12s 8}.mascot.grimace .lid{transform:scaleY(.25)}
+.mascot.naughty .lips{display:none}.mascot.naughty .jaw{display:none}.mascot.naughty .smirk{display:inline}
+.mascot.naughty .lid{transform:scaleY(.45)}.mascot.naughty .arch-r{transform:translateY(-4px) rotate(-10deg)}
+.mascot.naughty .blush{opacity:.85}.mascot.naughty .head{transform:rotate(-7deg)}.mascot.naughty .pupils{transform:translate(2px,1px)!important}
+.mascot.bite .arch-r{transform:translateY(-3px) rotate(-8deg)}
+@keyframes pnt{to{transform:translateX(3px) rotate(-3deg)}}
+@keyframes lk{from{transform:translateX(0)}to{transform:translateX(12px)}}

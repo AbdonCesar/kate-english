@@ -119,10 +119,10 @@ const deviceSpeak = (list, res) => {
 const sayEn = (t, slow) => speak([{ t, lang: 'en', slow }]);
 
 /* ---------------- mascote: Kate, a diva ---------------- */
-const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob', 'finger', 'tongue', 'bite', 'kiss', 'facepalm', 'shimmy'];
-const EMO = { finger: '🖕', tongue: '😛', bite: '🫦', kiss: '😘', facepalm: '🤦‍♀️', shimmy: '💃', dance: '💃', angry: '😡', flirt: '😏', cafune: '🥰', annoyed: '😤', cool: '😎', roll: '🙄' };
+const STATES = ['angry', 'happy', 'roll', 'cool', 'flirt', 'dance', 'annoyed', 'cafune', 'idle-bob', 'finger', 'tongue', 'bite', 'kiss', 'facepalm', 'shimmy', 'point', 'lick', 'grimace', 'naughty', 'wink'];
+const EMO = { finger: '🖕', tongue: '😛', bite: '🫦', kiss: '😘', facepalm: '🤦‍♀️', shimmy: '💃', dance: '💃', angry: '😡', flirt: '😏', cafune: '🥰', annoyed: '😤', cool: '😎', roll: '🙄', point: '👉', lick: '👅', grimace: '🤪', naughty: '😏', wink: '😉' };
 // gestos por situação; o dedo do meio some no modo boca limpa
-const GEST = { wrong: ['finger', 'tongue', 'facepalm', 'finger'], right: ['bite', 'kiss', 'shimmy', 'flirt', 'cool'], combo: ['shimmy', 'kiss', 'bite'], noheart: ['finger', 'facepalm'], poke: ['tongue', 'bite', 'kiss', 'roll'], drag: ['finger', 'annoyed'], quit: ['tongue', 'finger', 'kiss'] };
+const GEST = { wrong: ['finger', 'point', 'tongue', 'grimace', 'facepalm', 'point'], right: ['bite', 'lick', 'kiss', 'naughty', 'wink', 'shimmy'], combo: ['shimmy', 'kiss', 'lick', 'naughty'], noheart: ['finger', 'facepalm', 'point'], poke: ['tongue', 'grimace', 'naughty', 'wink', 'bite', 'lick'], swipe: ['lick', 'naughty', 'bite', 'kiss', 'wink'], drag: ['finger', 'point', 'annoyed'], quit: ['tongue', 'finger', 'kiss', 'grimace'], cafune: ['bite', 'naughty', 'lick'], idle: ['wink', 'lick', 'naughty'] };
 const gest = k => { let a = GEST[k] || []; if (st.mouth === 'clean') a = a.filter(x => x !== 'finger'); return a.length ? rnd(a) : null; };
 const M = $('mascot');
 const gpop = document.createElement('span'); gpop.className = 'gpop'; M.appendChild(gpop);
@@ -179,11 +179,14 @@ let down = null, lastTap = 0, tapT, longT, dragged = false, lastAct = Date.now()
 M.addEventListener('pointerdown', e => {
   down = { x: e.clientX, y: e.clientY, t: Date.now() }; dragged = false;
   try { M.setPointerCapture(e.pointerId); } catch (x) {}
-  longT = setTimeout(() => { if (down && !dragged) { down.long = true; react('cafune', 'flirt', rnd(['cafune', 'bite'])); M.classList.add('cafune'); } }, 550);
+  longT = setTimeout(() => { if (down && !dragged) { down.long = true; react('cafune', 'flirt'); M.classList.add('cafune'); } }, 550);
 });
 M.addEventListener('pointermove', e => {
   if (!down || dragged || down.long) return;
-  if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 28) { dragged = true; clearTimeout(longT); react('drag', 'shout'); if (navigator.vibrate) navigator.vibrate(60); }
+  if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 28) {
+    dragged = true; clearTimeout(longT);
+    if (Date.now() - down.t < 350) react('swipe', 'flirt'); else { react('drag', 'shout'); if (navigator.vibrate) navigator.vibrate(60); }
+  }
 });
 const up = () => {
   clearTimeout(longT); if (!down) return;
@@ -200,7 +203,7 @@ M.addEventListener('contextmenu', e => e.preventDefault());
 // parado muito tempo na trilha: ela provoca (uma vez por período parado)
 setInterval(() => {
   if ($('v-path').hidden || Date.now() - lastAct < 45000) return;
-  lastAct = Date.now(); face('idle-bob', 2200); const t = line('idle'); kate(t, 'irony'); speak([{ t, lang: 'pt', mood: 'irony' }]);
+  lastAct = Date.now(); const t = line('idle'); kate(t, 'irony', gest('idle')); speak([{ t, lang: 'pt', mood: 'irony' }]);
 }, 5000);
 
 /* ---------------- reconhecimento de fala ---------------- */
